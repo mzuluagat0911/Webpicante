@@ -19,7 +19,8 @@
       "growth loops",
       "propuesta de valor",
       "storytelling de marca",
-      "sistema de producción de contenido con IA"
+      "sistema de producción de contenido con IA",
+      "sistema de operación de contenido"
     ],
     "pulse": [
       "por qué mi competencia aparece antes en Google Maps",
@@ -37,7 +38,8 @@
       "rutina semanal de reputación en Google",
       "cuántas fotos subir a Google Business Profile",
       "cuántas reseñas necesito al mes en google maps",
-      "cómo responder reseñas de Google con IA"
+      "cómo responder reseñas de Google con IA",
+      "cómo subir la calificación en Google Maps"
     ]
   },
   "published": [
@@ -433,6 +435,30 @@
       "pathEn": "/en/blog/respond-google-reviews-ai-without-sounding-robotic",
       "titleEn": "How to Respond to Google Reviews with AI Without Sounding Like a Robot",
       "descriptionEn": "Learn how to respond to Google reviews with AI without sounding robotic. A human-criteria framework to keep your brand voice across every location."
+    },
+    {
+      "slug": "sistema-de-operacion-de-contenido",
+      "destino": "picante",
+      "keyword": "sistema de operación de contenido",
+      "date": "2026-11-21",
+      "title": "Sistema de operación de contenido: la máquina que publica sin depender de inspiración",
+      "description": "Un sistema de operación de contenido convierte ideas en piezas publicadas cada semana con cadencia real, roles claros y re-aprovechamiento para GEO.",
+      "path": "/blog/sistema-de-operacion-de-contenido",
+      "pathEn": "/en/blog/content-operation-system",
+      "titleEn": "The Content Machine: A Content Operation System That Ships Weekly",
+      "descriptionEn": "A content operation system is the full machine—ideas, brief, production, QA, publishing, measurement, repurposing—that ships weekly without burning out your team."
+    },
+    {
+      "slug": "como-subir-calificacion-google-maps",
+      "destino": "pulse",
+      "keyword": "cómo subir la calificación en Google Maps",
+      "date": "2026-11-21",
+      "title": "Cómo subir la calificación en Google Maps (y recuperarla si bajó)",
+      "description": "Cuántas reseñas de 5★ necesitas para subir de 4.2 a 4.5, por qué bajó tu rating y cómo recuperarlo. Fórmula, tablas y pasos accionables por rol.",
+      "path": "/blog/como-subir-calificacion-google-maps",
+      "pathEn": "/en/blog/raise-google-maps-rating",
+      "titleEn": "How to Raise Your Google Maps Rating (and Recover It If It Dropped)",
+      "descriptionEn": "The exact math to raise your Google Maps rating, how many 5-star reviews you need, and a weekly recovery plan by role for single and multi-location businesses."
     }
   ]
 }
