@@ -20,7 +20,8 @@
       "propuesta de valor",
       "storytelling de marca",
       "sistema de producción de contenido con IA",
-      "sistema de operación de contenido"
+      "sistema de operación de contenido",
+      "MER marketing efficiency ratio"
     ],
     "pulse": [
       "por qué mi competencia aparece antes en Google Maps",
@@ -39,7 +40,8 @@
       "cuántas fotos subir a Google Business Profile",
       "cuántas reseñas necesito al mes en google maps",
       "cómo responder reseñas de Google con IA",
-      "cómo subir la calificación en Google Maps"
+      "cómo subir la calificación en Google Maps",
+      "preguntas y respuestas de Google Business Profile"
     ]
   },
   "published": [
@@ -459,6 +461,30 @@
       "pathEn": "/en/blog/raise-google-maps-rating",
       "titleEn": "How to Raise Your Google Maps Rating (and Recover It If It Dropped)",
       "descriptionEn": "The exact math to raise your Google Maps rating, how many 5-star reviews you need, and a weekly recovery plan by role for single and multi-location businesses."
+    },
+    {
+      "slug": "mer-vs-roas-escalar-paid-media",
+      "destino": "picante",
+      "keyword": "MER marketing efficiency ratio",
+      "date": "2026-11-28",
+      "title": "MER vs. ROAS: la métrica real para escalar paid media",
+      "description": "El MER (ingresos totales ÷ inversión total) es la métrica de dirección para escalar. El ROAS por canal solo optimiza. Aprende a usar ambos sin romper la rentabilidad.",
+      "path": "/blog/mer-vs-roas-escalar-paid-media",
+      "pathEn": "/en/blog/mer-vs-roas-scale-paid-media",
+      "titleEn": "MER vs. ROAS: The Metric That Actually Decides If You Scale",
+      "descriptionEn": "MER (marketing efficiency ratio) = total revenue ÷ total marketing spend. It's the direction metric for scaling paid media profitably — not platform ROAS."
+    },
+    {
+      "slug": "preguntas-respuestas-google-business-profile",
+      "destino": "pulse",
+      "keyword": "preguntas y respuestas de Google Business Profile",
+      "date": "2026-11-28",
+      "title": "Preguntas y Respuestas de Google Business Profile: toma el control",
+      "description": "El Q&A de Google es la única parte de tu ficha donde un desconocido responde por ti. Protocolo de 5 pasos para auditarlo, sembrarlo y corregirlo.",
+      "path": "/blog/preguntas-respuestas-google-business-profile",
+      "pathEn": "/en/blog/google-business-profile-qa-control",
+      "titleEn": "Google Business Profile Q&A: Take Control Before a Stranger Answers",
+      "descriptionEn": "The Q&A on your Google Business Profile lets strangers answer for your business. Here's a 5-step protocol to audit, seed FAQs, monitor and fix it."
     }
   ]
 }
