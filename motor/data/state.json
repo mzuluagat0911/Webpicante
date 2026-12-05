@@ -21,7 +21,8 @@
       "storytelling de marca",
       "sistema de producción de contenido con IA",
       "sistema de operación de contenido",
-      "MER marketing efficiency ratio"
+      "MER marketing efficiency ratio",
+      "cómo diseñar una oferta"
     ],
     "pulse": [
       "por qué mi competencia aparece antes en Google Maps",
@@ -41,7 +42,8 @@
       "cuántas reseñas necesito al mes en google maps",
       "cómo responder reseñas de Google con IA",
       "cómo subir la calificación en Google Maps",
-      "preguntas y respuestas de Google Business Profile"
+      "preguntas y respuestas de Google Business Profile",
+      "cómo leer el rendimiento de tu Perfil de Empresa de Google"
     ]
   },
   "published": [
@@ -485,6 +487,30 @@
       "pathEn": "/en/blog/google-business-profile-qa-control",
       "titleEn": "Google Business Profile Q&A: Take Control Before a Stranger Answers",
       "descriptionEn": "The Q&A on your Google Business Profile lets strangers answer for your business. Here's a 5-step protocol to audit, seed FAQs, monitor and fix it."
+    },
+    {
+      "slug": "como-disenar-una-oferta",
+      "destino": "picante",
+      "keyword": "cómo diseñar una oferta",
+      "date": "2026-12-05",
+      "title": "Cómo diseñar una oferta que baje tu CAC | Picante Studio",
+      "description": "Cómo diseñar una oferta que reduce tu CAC sin descuentos: framework con ecuación de valor, unit economics y validación rápida con IA antes de escalar en paid.",
+      "path": "/blog/como-disenar-una-oferta",
+      "pathEn": "/en/blog/offer-architecture-lower-cac",
+      "titleEn": "Offer Architecture: Design an Offer That Lowers Your CAC",
+      "descriptionEn": "How to design an offer that lowers CAC and raises ROAS using a value equation—no discounts. Framework, anti-discount economics, and AI testing."
+    },
+    {
+      "slug": "como-leer-rendimiento-perfil-google",
+      "destino": "pulse",
+      "keyword": "cómo leer el rendimiento de tu Perfil de Empresa de Google",
+      "date": "2026-12-05",
+      "title": "Cómo leer el rendimiento de tu Perfil de Empresa de Google",
+      "description": "Aprende a leer el rendimiento de tu Perfil de Empresa de Google y a detectar los 3 números que avisan que pierdes clientes de tu zona en Maps.",
+      "path": "/blog/como-leer-rendimiento-perfil-google",
+      "pathEn": "/en/blog/read-google-business-profile-performance",
+      "titleEn": "How to Read Your Google Business Profile Performance (and Spot Zone Loss)",
+      "descriptionEn": "Learn how to read your Google Business Profile performance and spot the 3 numbers that warn Google is sending your customers to a competitor nearby."
     }
   ]
 }
