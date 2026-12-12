@@ -16,8 +16,17 @@
    * @param {'form'|'whatsapp'|'calendar'|'geo_audit'|'cac_calculator'|'zone_scan'|string} type
    * @param {Record<string, unknown>} [extra]
    */
+  var lastLeadKey = "";
+  var lastLeadAt = 0;
+
   function trackLead(type, extra) {
     if (!type) return;
+    // Evita doble disparo si hay más de un listener (p. ej. Calendar widget)
+    var now = Date.now();
+    var key = String(type) + "|" + String(window.location.pathname || "");
+    if (now - lastLeadAt < 500 && key === lastLeadKey) return;
+    lastLeadKey = key;
+    lastLeadAt = now;
     pushDataLayer(
       Object.assign(
         {
@@ -80,13 +89,13 @@
     return lower.indexOf("calendar.google.com") !== -1;
   }
 
-  function pathHasCalendarHost(nodes) {
+  function pathHasCalendarButton(nodes) {
     for (var i = 0; i < nodes.length; i++) {
       var node = nodes[i];
       if (!node || node.nodeType !== 1) continue;
+      // Solo el host del widget / botón, no toda la sección CTA
       if (node.id === "calendar-scheduling-button") return true;
-      if (node.id === "agenda-calendario") return true;
-      if (node.classList && node.classList.contains("calendar-scheduling-wrap")) return true;
+      if (node.getAttribute && node.getAttribute("data-event-name") === "calendar_fallback_click") return true;
       var href = hrefOf(node);
       if (isCalendarUrl(href)) return true;
     }
@@ -97,15 +106,15 @@
     var path = typeof e.composedPath === "function" ? e.composedPath() : [];
     if (!path.length && e.target) path = [e.target];
 
-    // 1) Google Calendar scheduling widget (injected button / shadow path)
-    if (pathHasCalendarHost(path)) {
+    // 1) Google Calendar scheduling widget (capture: no depende del bubble)
+    if (pathHasCalendarButton(path)) {
       trackLead("calendar");
       return;
     }
 
     var el = e.target;
     if (el && el.closest) {
-      if (el.closest("#calendar-scheduling-button, #agenda-calendario, .calendar-scheduling-wrap")) {
+      if (el.closest("#calendar-scheduling-button, a[data-event-name='calendar_fallback_click']")) {
         trackLead("calendar");
         return;
       }
@@ -150,36 +159,6 @@
     }
   }
 
-  // Capture phase: el widget de Calendar a veces corta el bubble
+  // Un solo listener en capture: cubre el botón inyectado de Google
   document.addEventListener("click", handleInteraction, true);
-
-  function bindCalendarButton() {
-    var host = document.getElementById("calendar-scheduling-button");
-    if (!host || host.getAttribute("data-track-bound") === "1") return;
-    host.setAttribute("data-track-bound", "1");
-    host.addEventListener(
-      "click",
-      function () {
-        trackLead("calendar");
-      },
-      true
-    );
-  }
-
-  function observeCalendar() {
-    bindCalendarButton();
-    var wrap = document.getElementById("agenda-calendario") || document.body;
-    if (!wrap || typeof MutationObserver === "undefined") return;
-    var obs = new MutationObserver(function () {
-      bindCalendarButton();
-    });
-    obs.observe(wrap, { childList: true, subtree: true });
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", observeCalendar);
-  } else {
-    observeCalendar();
-  }
-  window.addEventListener("load", bindCalendarButton);
 })();

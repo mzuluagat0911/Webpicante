@@ -470,17 +470,7 @@ function initCalendarScheduling(force) {
         label: calendarLabel(),
         target,
       });
-      // El widget de Google a veces no burbujea el click: binding directo al host
-      if (target.getAttribute("data-track-bound") !== "1") {
-        target.setAttribute("data-track-bound", "1");
-        target.addEventListener(
-          "click",
-          () => {
-            if (typeof window.trackLead === "function") window.trackLead("calendar");
-          },
-          true
-        );
-      }
+      // Tracking del clic: un solo listener en tracking.js (capture). No duplicar aquí.
       calendarLoaded = true;
       return true;
     } catch (_) {
