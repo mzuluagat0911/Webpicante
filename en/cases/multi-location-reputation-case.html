@@ -3,53 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9Z9WLK4');</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pulse Case: 29-location restaurant chain | Picante Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Pulse Case: 29-location restaurant chain | Picante</title>
     <meta name="description" content="How a 29-location restaurant chain went from 1.29 to 4.95 reviews per day and raised new-review rating from 4.00 to 4.80 with Pulse." />
     <link rel="canonical" href="https://www.wearepicante.com/en/cases/multi-location-reputation-case" />
     <link rel="alternate" hreflang="es" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
     <link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cases/multi-location-reputation-case" />
     <link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
     <link rel="icon" type="image/png" href="/assets/picante-red.png" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <meta name="theme-color" content="#c31c1e" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Picante Studio","url":"https://www.wearepicante.com/","logo":"https://www.wearepicante.com/assets/picante-red.png","sameAs":[]}</script>
     <style>
-      :root { --red:#c31c1e; --ink:#14110f; --muted:#6a635d; --line:#e7e2db; --bg:#faf8f5; --card:#ffffff; --measure:820px; }
-      * { box-sizing:border-box; }
-      body { margin:0; font-family:"Inter",system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
-      a { color:inherit; }
-      .topbar { border-bottom:1px solid var(--line); background:rgba(250,248,245,.9); }
-      .topbar-inner { max-width:1120px; margin:0 auto; padding:14px 24px; display:flex; justify-content:space-between; align-items:center; }
-      .brand img { height:26px; display:block; }
-      .topnav { display:flex; gap:20px; font-size:14px; font-weight:500; }
-      .topnav a { text-decoration:none; color:var(--muted); }
-      .wrap { max-width:var(--measure); margin:0 auto; padding:56px 24px 80px; }
-      .eyebrow { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--red); }
-      h1 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2.2rem,5.5vw,3.3rem); line-height:1.08; margin:12px 0 18px; }
-      h2 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(1.5rem,3.5vw,2rem); margin:36px 0 12px; }
-      .lead { color:var(--muted); font-size:1.12rem; margin:0 0 28px; }
-      .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; margin:16px 0; }
-      .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:18px 0; }
-      .metric { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; }
-      .metric strong { display:block; font-size:1.35rem; color:var(--red); margin-bottom:4px; }
-      .metric span { color:var(--muted); font-size:14px; }
-      ul { padding-left:20px; }
-      li { margin:8px 0; }
-      .cta { background:var(--ink); color:#fff; border-radius:18px; padding:32px; margin-top:44px; text-align:center; }
-      .cta h2 { color:#fff; margin-top:0; }
-      .cta p { color:rgba(255,255,255,.78); }
-      .btn { display:inline-block; background:var(--red); color:#fff; text-decoration:none; font-weight:600; padding:13px 24px; border-radius:999px; margin-top:10px; }
-      footer { border-top:1px solid var(--line); padding:28px 0 48px; }
-      .foot { max-width:1120px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; color:var(--muted); font-size:14px; }
-      .foot a { text-decoration:none; color:var(--muted); }
-      .note { font-size:13px; color:var(--muted); }
+      .case-hero { padding: calc(var(--nav-h) + 72px) 0 56px; background: radial-gradient(ellipse 80% 50% at 10% 0%, rgba(195,28,30,.08), transparent 55%), linear-gradient(180deg,#f5f5f7 0%,#fff 100%); }
+      .case-eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--brand); margin:0 0 18px; }
+      .case-eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--brand); }
+      .case-hero h1 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2.4rem,5.5vw,3.6rem); line-height:1.05; letter-spacing:-.02em; margin:0 0 20px; max-width:18ch; }
+      .case-lead { font-size:1.15rem; color:var(--ink-soft); max-width:58ch; margin:0 0 28px; }
+      .case-meta { display:flex; flex-wrap:wrap; gap:10px 18px; color:var(--ink-faint); font-size:14px; font-weight:500; }
+      .case-meta span::before { content:"·"; margin-right:18px; color:var(--line); }
+      .case-meta span:first-child::before { content:none; margin:0; }
+      .case-section { padding:72px 0; }
+      .case-section--soft { background:var(--bg-soft); }
+      .case-section h2 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(1.8rem,3.5vw,2.4rem); line-height:1.15; margin:0 0 18px; }
+      .case-section p, .case-section li { color:var(--ink-soft); max-width:62ch; }
+      .case-section ul { margin:0; padding-left:1.15rem; }
+      .case-section li { margin:10px 0; }
+      .metrics-row { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:28px; }
+      .metric-tile { background:#fff; border:1px solid var(--line); border-radius:var(--radius-md); padding:22px 20px; }
+      .metric-tile strong { display:block; font-size:clamp(1.6rem,3vw,2rem); letter-spacing:-.03em; color:var(--brand); margin-bottom:6px; }
+      .metric-tile span { display:block; font-size:13px; line-height:1.4; color:var(--ink-faint); }
+      .result-list { margin-top:28px; background:#fff; border:1px solid var(--line); border-radius:var(--radius-lg); padding:28px 30px; }
+      .result-list .note { margin:18px 0 0; font-size:13px; color:var(--ink-faint); }
+      .case-cta { margin:0; padding:72px 0 96px; background:var(--bg-dark); color:#fff; text-align:center; }
+      .case-cta h2 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2rem,4vw,2.8rem); margin:0 0 12px; color:#fff; }
+      .case-cta p { color:rgba(255,255,255,.68); max-width:42ch; margin:0 auto 24px; }
+      .site-header { position:fixed; inset:0 0 auto; z-index:40; height:var(--nav-h); display:flex; align-items:center; background:rgba(255,255,255,.86); backdrop-filter:saturate(160%) blur(14px); border-bottom:1px solid var(--line); }
+      .site-header .container { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+      .site-header .brand img { height:26px; width:auto; display:block; }
+      .site-header nav { display:flex; align-items:center; gap:22px; font-size:14px; font-weight:500; }
+      .site-header nav a { text-decoration:none; color:var(--ink-soft); }
+      .site-header nav a:hover, .site-header nav a[aria-current="page"] { color:var(--ink); }
+      .site-footer { border-top:1px solid var(--line); padding:28px 0 48px; color:var(--ink-faint); font-size:14px; }
+      .site-footer .container { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+      .site-footer a { color:var(--ink-faint); text-decoration:none; }
+      @media (max-width:900px) { .metrics-row { grid-template-columns:repeat(2,1fr); } }
+      @media (max-width:560px) { .metrics-row { grid-template-columns:1fr; } .case-hero h1 { max-width:none; } }
     </style>
   </head>
   <body>
-    <header class="topbar">
-      <div class="topbar-inner">
-        <a class="brand" href="/"><img src="/assets/picante-black.png" alt="Picante Studio" /></a>
-        <nav class="topnav">
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9Z9WLK4" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/" aria-label="Picante Studio"><img src="/assets/picante-black.png" alt="Picante Studio" width="1639" height="507" /></a>
+        <nav aria-label="Main">
           <a href="/en/services">Services</a>
           <a href="/en/cases" aria-current="page">Cases</a>
           <a href="/en/pulse">Pulse</a>
@@ -57,56 +67,48 @@
         </nav>
       </div>
     </header>
-    <main class="wrap">
-      <p class="eyebrow">Case study · Pulse</p>
-      <h1>Local reputation for a 29-location restaurant chain</h1>
-      <p class="lead">A restaurant chain with 29 locations (mostly in Greater Buenos Aires, Argentina) connected Pulse in September 2026. We compare May–August 2026 (before) with September and October 1–20 2026 (with Pulse).</p>
-
-      <h2>The challenge</h2>
-      <p>Operate reviews and replies at multi-location scale without losing speed or brand tone. Before Pulse, new-review volume was low and incoming ratings did not protect brand perception on Google Maps.</p>
-
-      <h2>What we built</h2>
-      <ul>
-        <li>Connected locations to Pulse (September 2026).</li>
-        <li>Operational review replies in the brand's voice.</li>
-        <li>Tracking of volume, new-review rating, 5★/1★ mix, and views-to-actions conversion.</li>
-      </ul>
-
-      <h2>Verified results</h2>
-      <div class="metrics">
-        <div class="metric"><strong>4.95</strong><span>reviews/day (Oct 1–20) vs 1.29 May–Aug</span></div>
-        <div class="metric"><strong>4.80</strong><span>new-review rating (Oct 1–20) vs 4.00 May–Aug</span></div>
-        <div class="metric"><strong>93%</strong><span>5★ reviews (from 66%)</span></div>
-        <div class="metric"><strong>7.9%</strong><span>views→actions conversion (Sep) vs 4.7% (May)</span></div>
-      </div>
-      <div class="card">
-        <ul>
-          <li>445 published review replies, 0 pending (as of 20 Oct 2026).</li>
-          <li>+154% reviews/day in Sep+Oct vs May–Aug; 164 new reviews in that window.</li>
-          <li>August new-review rating was 4.26; October 1–20 reached 4.80 (+0.54).</li>
-          <li>1★ reviews: 19% → 4%.</li>
-          <li>Visibility 1–18 Oct vs 1–18 Sep 2026: +15% total views (38,099 vs 33,236) and +23% on Google Maps (29,975 vs 24,301).</li>
-          <li>Palermo Hollywood sub-case: monthly rating 2.33 (August) → 5.0 (October 1–20); reviews 2 (Sep) → 30 (Oct 1–20).</li>
-        </ul>
-        <p class="note">Source: Pulse and Google Business Profile data. October is partial (1–20); no end-of-month projection is used.</p>
-        <p class="note">{{TODO_MATEO: authorization to name the client (Don Antonio). Using generic description until confirmed.}}</p>
-      </div>
-
-      <h2>Service used</h2>
-      <p><a href="/en/pulse" style="color:var(--red);font-weight:600;">Explore Pulse →</a></p>
-
-      <section class="cta">
-        <h2>Want to scan your local area on Google Maps?</h2>
-        <p>Book a Pulse demo and we will review your reputation against local competitors.</p>
-        <a class="btn" href="/en/pulse">Go to Pulse</a>
+    <main>
+      <section class="case-hero">
+        <div class="container">
+          <p class="case-eyebrow">Case · Pulse</p>
+          <h1>Local reputation for a 29-location restaurant chain</h1>
+          <p class="case-lead">A restaurant chain with 29 locations (mostly in Greater Buenos Aires, Argentina) connected Pulse in September 2026. We compare May–August 2026 (before) with September and October 1–20 2026 (with Pulse).</p>
+          <div class="case-meta"><span>Pulse</span><span>Multi-location</span><span>Google Maps</span><span>Sep–Oct 2026</span></div>
+        </div>
+      </section>
+      <section class="case-section"><div class="container"><h2>The challenge</h2><p>Operate reviews and replies at multi-location scale without losing speed or brand tone. Before Pulse, new-review volume was low and incoming ratings did not protect brand perception on Google Maps.</p></div></section>
+      <section class="case-section case-section--soft"><div class="container"><h2>What we built</h2><ul><li>Connected locations to Pulse (September 2026).</li><li>Operational review replies in the brand's voice.</li><li>Tracking of volume, new-review rating, 5★/1★ mix, and views-to-actions conversion.</li></ul></div></section>
+      <section class="case-section">
+        <div class="container">
+          <h2>Results</h2>
+          <div class="metrics-row">
+            <div class="metric-tile"><strong>4.95</strong><span>reviews/day (Oct 1–20) vs 1.29 May–Aug</span></div>
+            <div class="metric-tile"><strong>4.80</strong><span>new-review rating vs 4.00 May–Aug</span></div>
+            <div class="metric-tile"><strong>93%</strong><span>5★ reviews (from 66%)</span></div>
+            <div class="metric-tile"><strong>7.9%</strong><span>views→actions conversion (Sep) vs 4.7% (May)</span></div>
+          </div>
+          <div class="result-list">
+            <ul>
+              <li>445 published review replies, 0 pending (as of 20 Oct 2026).</li>
+              <li>+154% reviews/day in Sep+Oct vs May–Aug; 164 new reviews in that window.</li>
+              <li>August new-review rating 4.26 → October 1–20: 4.80 (+0.54).</li>
+              <li>1★ reviews: 19% → 4%.</li>
+              <li>Visibility 1–18 Oct vs 1–18 Sep 2026: +15% total views (38,099 vs 33,236) and +23% on Google Maps (29,975 vs 24,301).</li>
+              <li>Palermo Hollywood location: monthly rating 2.33 (August) → 5.0 (October 1–20); reviews 2 (Sep) → 30 (Oct 1–20).</li>
+            </ul>
+            <p class="note">Source: Pulse and Google Business Profile. October is partial (1–20); no end-of-month projection is used.</p>
+          </div>
+        </div>
+      </section>
+      <section class="case-cta">
+        <div class="container">
+          <h2>Want to scan your local area on Google Maps?</h2>
+          <p>Book a Pulse demo and we will review your reputation against local competitors.</p>
+          <a class="btn btn-primary" href="/en/pulse">Explore Pulse</a>
+        </div>
       </section>
     </main>
-    <footer>
-      <div class="foot">
-        <p>© 2026 Picante Studio</p>
-        <p><a href="/">Home</a> · <a href="/en/cases">Cases</a> · <a href="/en/pulse">Pulse</a></p>
-      </div>
-    </footer>
+    <footer class="site-footer"><div class="container"><p>© 2026 Picante Studio</p><p><a href="/">Home</a> · <a href="/en/cases">Cases</a> · <a href="/en/pulse">Pulse</a></p></div></footer>
     <script src="/tracking.js" defer></script>
   </body>
 </html>
