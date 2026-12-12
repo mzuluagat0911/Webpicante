@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9Z9WLK4');</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de CAC Máximo para Paid Media | Picante</title>
+    <meta name="description" content="Calcula tu CAC máximo rentable según tu ticket medio, margen bruto y tasa de recompra." />
+    <link rel="canonical" href="https://www.wearepicante.com/calculadora-cac" />
+    <link rel="alternate" hreflang="es" href="https://www.wearepicante.com/calculadora-cac" />
+    <link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cac-calculator" />
+    <link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/calculadora-cac" />
+    <link rel="icon" type="image/png" href="/assets/picante-red.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Picante Studio", "url": "https://www.wearepicante.com/", "logo": "https://www.wearepicante.com/assets/picante-red.png", "sameAs": []}</script>
+    <style>
+      :root { --red:#c31c1e; --ink:#14110f; --muted:#6a635d; --line:#e7e2db; --bg:#faf8f5; --card:#ffffff; }
+      * { box-sizing:border-box; }
+      body { margin:0; font-family:"Inter",system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+      .topbar { border-bottom:1px solid var(--line); background:rgba(250,248,245,.9); }
+      .topbar-inner { max-width:960px; margin:0 auto; padding:14px 24px; display:flex; justify-content:space-between; align-items:center; }
+      .brand img { height:26px; display:block; }
+      .topnav { display:flex; gap:18px; font-size:14px; }
+      .topnav a { text-decoration:none; color:var(--muted); }
+      .wrap { max-width:680px; margin:0 auto; padding:56px 24px 80px; }
+      .eyebrow { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--red); margin:0 0 10px; }
+      h1 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2.2rem,5.5vw,3.2rem); line-height:1.08; margin:0 0 16px; }
+      .lead { color:var(--muted); margin:0 0 28px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px; }
+      label { display:block; font-size:14px; font-weight:600; margin:14px 0 6px; }
+      input { width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--line); font:inherit; }
+      .btn { display:inline-block; margin-top:20px; background:var(--red); color:#fff; border:0; border-radius:999px; padding:14px 26px; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+      .result { margin-top:22px; padding:18px; border-radius:12px; background:#faf2f2; border:1px solid #f0d0d0; }
+      .result strong { font-size:1.4rem; color:var(--red); }
+</style>
+  </head>
+  <body>
+    <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img src="/assets/picante-black.png" alt="Picante Studio" /></a><nav class="topnav"><a href="/servicios/performance-paid-media">Performance</a><a href="/en/cac-calculator" hreflang="en">EN</a></nav></div></header>
+    <main class="wrap">
+      <p class="eyebrow">Herramienta de Paid Media</p>
+      <h1>Calcula tu CAC máximo rentable</h1>
+      <p class="lead">Calcula tu CAC máximo rentable según tu ticket medio, margen bruto y tasa de recompra.</p>
+      <form class="card" id="cacCalcForm">
+        <label>Ticket medio (USD)</label>
+        <input id="aov" type="number" min="1" step="0.01" required value="80" />
+        <label>Margen bruto (%)</label>
+        <input id="margin" type="number" min="1" max="100" step="1" required value="55" />
+        <label>Compras promedio por cliente (12 meses)</label>
+        <input id="orders" type="number" min="1" step="0.1" required value="1.8" />
+        <label>Email para enviarte el desglose</label>
+        <input id="cacEmail" type="email" required placeholder="tu@marca.com" />
+        <button class="btn" type="submit">Calcular CAC máximo</button>
+        <div class="result" id="cacResult" hidden></div>
+      </form>
+    </main>
+    <script src="/tracking.js" defer></script>
+    <script>
+      document.getElementById("cacCalcForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var aov = parseFloat(document.getElementById("aov").value) || 0;
+        var margin = (parseFloat(document.getElementById("margin").value) || 0) / 100;
+        var orders = parseFloat(document.getElementById("orders").value) || 1;
+        var firstOrderProfit = aov * margin;
+        var ltvProfit = firstOrderProfit * orders;
+        var maxCac = ltvProfit * 0.33;
+        var out = document.getElementById("cacResult");
+        out.innerHTML = "CAC máximo recomendado (LTV:CAC 3:1): <strong>$" + maxCac.toFixed(2) + " USD</strong><br><small>Margen bruto primera compra: $" + firstOrderProfit.toFixed(2) + " · LTV bruto: $" + ltvProfit.toFixed(2) + "</small>";
+        out.hidden = false;
+        if (typeof window.trackLead === "function") window.trackLead("cac_calculator");
+      });
+    </script>
+  </body>
+</html>

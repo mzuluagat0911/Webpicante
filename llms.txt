@@ -10,10 +10,10 @@ It is for restaurant owners, retail and local services, and operations teams tha
 
 Pulse is not an ads agency. It does not run Meta ads, Google Ads, or e-commerce performance campaigns.
 
-- Spanish landing: https://wearepicante.com/pulse
-- English landing: https://wearepicante.com/en/pulse
-- Spanish blog: https://wearepicante.com/pulse/blog
-- English blog: https://wearepicante.com/en/pulse/blog
+- Spanish landing: https://www.wearepicante.com/pulse
+- English landing: https://www.wearepicante.com/en/pulse
+- Spanish blog: https://www.wearepicante.com/pulse/blog
+- English blog: https://www.wearepicante.com/en/pulse/blog
 
 Pulse es el software de Picante Studio que monitorea la zona de un negocio en Google Maps, compara rating, reseñas y actividad de la competencia, y responde reseñas con el tono de la marca. Sirve a restaurantes, retail y operaciones con varios locales en ciudades de USA y LATAM. No es una agencia de anuncios.
 
@@ -25,6 +25,24 @@ Picante is not a shop for isolated ads or one-off assets. Pulse is its separate 
 
 Picante Studio es la agencia de growth que diseña sistemas de crecimiento para marcas que ya venden en USA, LATAM y Europa. Junta estrategia, creatividad, performance e inteligencia artificial en un solo equipo. Pulse es el software aparte, para reputación en Google Maps.
 
-- Home: https://wearepicante.com/
-- Blog: https://wearepicante.com/blog
-- English blog: https://wearepicante.com/en/blog
+- Home: https://www.wearepicante.com/
+- Blog: https://www.wearepicante.com/blog
+- English blog: https://www.wearepicante.com/en/blog
+- Reportes: https://www.wearepicante.com/reportes
+
+## Services / Servicios
+
+- Performance & Paid Media (Meta Ads, Google Ads, TikTok Ads, MER/CAC)
+- AI Content Production (creative systems & social content)
+- GEO & AEO Consulting (ChatGPT, Perplexity, Google AI Overviews visibility)
+- Brand Strategy & Positioning
+- Web Development for Growth
+
+## Key Guides / Guías pilar
+
+- What is GEO (ES): https://www.wearepicante.com/blog/que-es-geo
+- What is GEO (EN): https://www.wearepicante.com/en/blog/what-is-geo
+- How to get ChatGPT to recommend your brand (ES): https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca
+- How to get ChatGPT to recommend your brand (EN): https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand
+- Google Maps 3-Pack Guide (ES): https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps
+- Google Maps 3-Pack Guide (EN): https://www.wearepicante.com/en/blog/google-maps-3-pack-how-to-rank

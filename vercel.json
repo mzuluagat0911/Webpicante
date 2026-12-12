@@ -1,29 +1,424 @@
 {
   "rewrites": [
-    { "source": "/pulse/blog", "destination": "/blog/pulse.html" },
-    { "source": "/en/pulse/blog", "destination": "/en/blog/pulse.html" },
-    { "source": "/pulse/privacidad", "destination": "/pulse-privacidad.html" },
-    { "source": "/pulse/terminos", "destination": "/pulse-terminos.html" },
-    { "source": "/en/pulse", "destination": "/en/pulse.html" },
-    { "source": "/pulse", "destination": "/pulse.html" },
-    { "source": "/reportes/privacidad", "destination": "/reportes-privacidad.html" },
-    { "source": "/reportes", "destination": "/reportes.html" },
-    { "source": "/blog", "destination": "/blog/index.html" },
-    { "source": "/blog/:slug", "destination": "/blog/:slug.html" },
-    { "source": "/en/blog", "destination": "/en/blog/index.html" },
-    { "source": "/en/blog/:slug", "destination": "/en/blog/:slug.html" }
+    {
+      "source": "/pulse/blog",
+      "destination": "/blog/pulse.html"
+    },
+    {
+      "source": "/en/pulse/blog",
+      "destination": "/en/blog/pulse.html"
+    },
+    {
+      "source": "/pulse/blog/:slug",
+      "destination": "/pulse/blog/:slug.html"
+    },
+    {
+      "source": "/en/pulse/blog/:slug",
+      "destination": "/en/pulse/blog/:slug.html"
+    },
+    {
+      "source": "/pulse/privacidad",
+      "destination": "/pulse-privacidad.html"
+    },
+    {
+      "source": "/pulse/terminos",
+      "destination": "/pulse-terminos.html"
+    },
+    {
+      "source": "/en/pulse",
+      "destination": "/en/pulse.html"
+    },
+    {
+      "source": "/pulse",
+      "destination": "/pulse.html"
+    },
+    {
+      "source": "/reportes/privacidad",
+      "destination": "/reportes-privacidad.html"
+    },
+    {
+      "source": "/reportes",
+      "destination": "/reportes.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug.html"
+    },
+    {
+      "source": "/en/blog",
+      "destination": "/en/blog/index.html"
+    },
+    {
+      "source": "/en/blog/:slug",
+      "destination": "/en/blog/:slug.html"
+    },
+    {
+      "source": "/autores/:slug",
+      "destination": "/autores/:slug.html"
+    },
+    {
+      "source": "/en/authors/:slug",
+      "destination": "/en/authors/:slug.html"
+    },
+    {
+      "source": "/servicios",
+      "destination": "/servicios/index.html"
+    },
+    {
+      "source": "/servicios/:slug",
+      "destination": "/servicios/:slug.html"
+    },
+    {
+      "source": "/en/services",
+      "destination": "/en/services/index.html"
+    },
+    {
+      "source": "/en/services/:slug",
+      "destination": "/en/services/:slug.html"
+    },
+    {
+      "source": "/casos",
+      "destination": "/casos/index.html"
+    },
+    {
+      "source": "/casos/:slug",
+      "destination": "/casos/:slug.html"
+    },
+    {
+      "source": "/en/cases",
+      "destination": "/en/cases/index.html"
+    },
+    {
+      "source": "/en/cases/:slug",
+      "destination": "/en/cases/:slug.html"
+    },
+    {
+      "source": "/auditoria-geo",
+      "destination": "/auditoria-geo.html"
+    },
+    {
+      "source": "/en/geo-audit",
+      "destination": "/en/geo-audit.html"
+    },
+    {
+      "source": "/calculadora-cac",
+      "destination": "/calculadora-cac.html"
+    },
+    {
+      "source": "/en/cac-calculator",
+      "destination": "/en/cac-calculator.html"
+    }
   ],
   "redirects": [
-    { "source": "/pulse/pulse.html", "destination": "/pulse", "permanent": true },
-    { "source": "/pulse/pulse-privacidad.html", "destination": "/pulse/privacidad", "permanent": true },
-    { "source": "/pulse/pulse-terminos.html", "destination": "/pulse/terminos", "permanent": true },
-    { "source": "/pulse-privacidad.html", "destination": "/pulse/privacidad", "permanent": true },
-    { "source": "/pulse-terminos.html", "destination": "/pulse/terminos", "permanent": true },
-    { "source": "/en/pulse.html", "destination": "/en/pulse", "permanent": true },
-    { "source": "/pulse.html", "destination": "/pulse", "permanent": true },
-    { "source": "/reportes.html", "destination": "/reportes", "permanent": true },
-    { "source": "/reportes-privacidad.html", "destination": "/reportes/privacidad", "permanent": true },
-    { "source": "/blog/pulse/", "destination": "/pulse/blog", "permanent": true },
-    { "source": "/en/blog/pulse/", "destination": "/en/pulse/blog", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "wearepicante.com"
+        }
+      ],
+      "destination": "https://www.wearepicante.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/pulse/pulse.html",
+      "destination": "/pulse",
+      "permanent": true
+    },
+    {
+      "source": "/pulse/pulse-privacidad.html",
+      "destination": "/pulse/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/pulse/pulse-terminos.html",
+      "destination": "/pulse/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/pulse-privacidad.html",
+      "destination": "/pulse/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/pulse-terminos.html",
+      "destination": "/pulse/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/en/pulse.html",
+      "destination": "/en/pulse",
+      "permanent": true
+    },
+    {
+      "source": "/pulse.html",
+      "destination": "/pulse",
+      "permanent": true
+    },
+    {
+      "source": "/reportes.html",
+      "destination": "/reportes",
+      "permanent": true
+    },
+    {
+      "source": "/reportes-privacidad.html",
+      "destination": "/reportes/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pulse/",
+      "destination": "/pulse/blog",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/pulse/",
+      "destination": "/en/pulse/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sistema-de-operacion-de-contenido",
+      "destination": "/blog/sistema-de-contenido-con-ia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sistema-produccion-contenido-con-ia",
+      "destination": "/blog/sistema-de-contenido-con-ia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sistema-de-contenido-para-redes-sociales",
+      "destination": "/blog/sistema-de-contenido-con-ia",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/content-operation-system",
+      "destination": "/en/blog/ai-content-system",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ai-content-production-system",
+      "destination": "/en/blog/ai-content-system",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/social-media-content-system",
+      "destination": "/en/blog/ai-content-system",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-resenas-negativas-google",
+      "destination": "/pulse/blog/como-responder-resenas-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-resenas-positivas-google",
+      "destination": "/pulse/blog/como-responder-resenas-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-resenas-google-ia-sin-sonar-robot",
+      "destination": "/pulse/blog/como-responder-resenas-google",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-to-respond-negative-google-reviews",
+      "destination": "/en/pulse/blog/how-to-respond-google-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-to-respond-positive-google-reviews",
+      "destination": "/en/pulse/blog/how-to-respond-google-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/respond-google-reviews-ai-without-sounding-robotic",
+      "destination": "/en/pulse/blog/how-to-respond-google-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cada-cuanto-actualizar-google-business-profile",
+      "destination": "/pulse/blog/rutina-reputacion-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rutina-semanal-reputacion-google",
+      "destination": "/pulse/blog/rutina-reputacion-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-often-update-google-business-profile",
+      "destination": "/en/pulse/blog/google-business-profile-reputation-routine",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/weekly-google-reputation-routine",
+      "destination": "/en/pulse/blog/google-business-profile-reputation-routine",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-auditar-competencia-google-maps",
+      "destination": "/pulse/blog/como-auditar-competencia-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-elegir-categoria-google-business-profile",
+      "destination": "/pulse/blog/como-elegir-categoria-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-eliminar-resenas-falsas-google",
+      "destination": "/pulse/blog/como-eliminar-resenas-falsas-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-entrar-pack-3-google-maps",
+      "destination": "/pulse/blog/como-entrar-pack-3-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-leer-rendimiento-perfil-google",
+      "destination": "/pulse/blog/como-leer-rendimiento-perfil-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-responder-resenas-google",
+      "destination": "/pulse/blog/como-responder-resenas-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-se-calcula-calificacion-estrellas-google",
+      "destination": "/pulse/blog/como-se-calcula-calificacion-estrellas-google",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-subir-calificacion-google-maps",
+      "destination": "/pulse/blog/como-subir-calificacion-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuantas-fotos-google-business-profile",
+      "destination": "/pulse/blog/cuantas-fotos-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cuantas-resenas-al-mes-google-maps",
+      "destination": "/pulse/blog/cuantas-resenas-al-mes-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gestionar-resenas-google-multi-sucursal",
+      "destination": "/pulse/blog/gestionar-resenas-google-multi-sucursal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pedir-resenas-google-sin-que-borren-2026",
+      "destination": "/pulse/blog/pedir-resenas-google-sin-que-borren-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/por-que-mi-competencia-aparece-antes-google-maps",
+      "destination": "/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/por-que-mi-negocio-no-aparece-google-maps",
+      "destination": "/pulse/blog/por-que-mi-negocio-no-aparece-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/blog/preguntas-respuestas-google-business-profile",
+      "destination": "/pulse/blog/preguntas-respuestas-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rutina-reputacion-google-business-profile",
+      "destination": "/pulse/blog/rutina-reputacion-google-business-profile",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ask-google-reviews-without-deletion-2026",
+      "destination": "/en/pulse/blog/ask-google-reviews-without-deletion-2026",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/audit-competition-google-maps-checklist",
+      "destination": "/en/pulse/blog/audit-competition-google-maps-checklist",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/business-not-showing-google-maps",
+      "destination": "/en/pulse/blog/business-not-showing-google-maps",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/choose-google-business-profile-category",
+      "destination": "/en/pulse/blog/choose-google-business-profile-category",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/google-business-profile-qa-control",
+      "destination": "/en/pulse/blog/google-business-profile-qa-control",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/google-business-profile-reputation-routine",
+      "destination": "/en/pulse/blog/google-business-profile-reputation-routine",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/google-maps-3-pack-how-to-rank",
+      "destination": "/en/pulse/blog/google-maps-3-pack-how-to-rank",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/google-maps-reviews-per-month-ranking",
+      "destination": "/en/pulse/blog/google-maps-reviews-per-month-ranking",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-google-calculates-star-rating",
+      "destination": "/en/pulse/blog/how-google-calculates-star-rating",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-many-photos-google-business-profile-maps",
+      "destination": "/en/pulse/blog/how-many-photos-google-business-profile-maps",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/how-to-respond-google-reviews",
+      "destination": "/en/pulse/blog/how-to-respond-google-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/manage-google-reviews-multiple-locations",
+      "destination": "/en/pulse/blog/manage-google-reviews-multiple-locations",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/raise-google-maps-rating",
+      "destination": "/en/pulse/blog/raise-google-maps-rating",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/read-google-business-profile-performance",
+      "destination": "/en/pulse/blog/read-google-business-profile-performance",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/remove-fake-google-reviews",
+      "destination": "/en/pulse/blog/remove-fake-google-reviews",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/why-competitor-outranks-you-google-maps",
+      "destination": "/en/pulse/blog/why-competitor-outranks-you-google-maps",
+      "permanent": true
+    }
   ]
 }

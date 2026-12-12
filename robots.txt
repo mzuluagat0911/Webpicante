@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wearepicante.com/sitemap.xml
+Sitemap: https://www.wearepicante.com/sitemap.xml

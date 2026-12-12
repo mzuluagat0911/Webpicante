@@ -222,6 +222,7 @@ export function renderBlogIndex(
     <main class="grid">
 ${cards || `      <p class="empty">${c.empty}</p>`}
     </main>
+    <script src="/tracking.js" defer></script>
   </body>
 </html>
 `;

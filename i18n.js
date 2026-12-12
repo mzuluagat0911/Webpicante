@@ -49,6 +49,7 @@
         titleL2a: "atención ",
         titleL2em: "no gritan.",
         titleL3: "Conectan.",
+        category: "Agencia de growth y performance para marcas en LATAM, USA y España.",
         sub: "Diseñamos sistemas de crecimiento donde estrategia, creatividad e inteligencia artificial trabajan como uno solo.",
         definition:
           "Picante Studio es la agencia de growth que diseña sistemas de crecimiento para marcas que ya venden en USA, LATAM y Europa. Junta estrategia, creatividad, performance e inteligencia artificial en un solo equipo. El trabajo se mide con diagnóstico, ejecución y resultados.",
@@ -287,6 +288,7 @@
         titleL2a: "attention ",
         titleL2em: "don't shout.",
         titleL3: "They connect.",
+        category: "Growth & performance agency for brands in LATAM, the US and Spain.",
         sub: "We design growth systems where strategy, creativity, and artificial intelligence work as one.",
         definition:
           "Picante Studio is the growth agency that designs growth systems for brands that already sell in the US, Latin America, and Europe. It brings strategy, creativity, performance, and artificial intelligence into one team. The work is measured with a diagnostic, execution, and results.",

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9Z9WLK4');</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free GEO Audit: Does ChatGPT Recommend Your Brand? | Picante</title>
+    <meta name="description" content="Request a free GEO audit to see if ChatGPT, Perplexity, and Google AI Overviews cite your brand." />
+    <link rel="canonical" href="https://www.wearepicante.com/en/geo-audit" />
+    <link rel="alternate" hreflang="es" href="https://www.wearepicante.com/auditoria-geo" />
+    <link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/geo-audit" />
+    <link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/auditoria-geo" />
+    <link rel="icon" type="image/png" href="/assets/picante-red.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Picante Studio", "url": "https://www.wearepicante.com/", "logo": "https://www.wearepicante.com/assets/picante-red.png", "sameAs": []}</script>
+    <style>
+      :root { --red:#c31c1e; --ink:#14110f; --muted:#6a635d; --line:#e7e2db; --bg:#faf8f5; --card:#ffffff; }
+      * { box-sizing:border-box; }
+      body { margin:0; font-family:"Inter",system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
+      .topbar { border-bottom:1px solid var(--line); background:rgba(250,248,245,.9); }
+      .topbar-inner { max-width:960px; margin:0 auto; padding:14px 24px; display:flex; justify-content:space-between; align-items:center; }
+      .brand img { height:26px; display:block; }
+      .topnav { display:flex; gap:18px; font-size:14px; }
+      .topnav a { text-decoration:none; color:var(--muted); }
+      .wrap { max-width:680px; margin:0 auto; padding:56px 24px 80px; }
+      .eyebrow { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--red); margin:0 0 10px; }
+      h1 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2.2rem,5.5vw,3.2rem); line-height:1.08; margin:0 0 16px; }
+      .lead { color:var(--muted); margin:0 0 28px; }
+      .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:28px; }
+      label { display:block; font-size:14px; font-weight:600; margin:14px 0 6px; }
+      input { width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--line); font:inherit; }
+      .btn { display:inline-block; margin-top:20px; background:var(--red); color:#fff; border:0; border-radius:999px; padding:14px 26px; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+      .result { margin-top:22px; padding:18px; border-radius:12px; background:#faf2f2; border:1px solid #f0d0d0; }
+      .result strong { font-size:1.4rem; color:var(--red); }
+</style>
+  </head>
+  <body>
+    <header class="topbar"><div class="topbar-inner"><a class="brand" href="/"><img src="/assets/picante-black.png" alt="Picante Studio" /></a><nav class="topnav"><a href="/en/services/geo-aeo-consulting">GEO Consulting</a><a href="/auditoria-geo" hreflang="es">ES</a></nav></div></header>
+    <main class="wrap">
+      <p class="eyebrow">Free GEO Audit</p>
+      <h1>Does ChatGPT recommend your brand?</h1>
+      <p class="lead">Request a free GEO audit to see if ChatGPT, Perplexity, and Google AI Overviews cite your brand.</p>
+      <form class="card" id="geoAuditForm">
+        <label>Website URL</label>
+        <input name="web" type="url" required placeholder="https://tumarca.com" />
+        <label>Brand name</label>
+        <input name="brand" type="text" required placeholder="Your brand" />
+        <label>Work email</label>
+        <input name="email" type="email" required placeholder="tu@marca.com" />
+        <label>WhatsApp</label>
+        <input name="whatsapp" type="tel" required placeholder="+57 300 000 0000" />
+        <button class="btn" type="submit">Request free GEO audit</button>
+        <div class="result" id="geoAuditOk" hidden>Audit requested. We will send your AI visibility snapshot shortly.</div>
+      </form>
+    </main>
+    <script src="/tracking.js" defer></script>
+    <script>
+      document.getElementById("geoAuditForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (typeof window.trackLead === "function") window.trackLead("geo_audit");
+        document.getElementById("geoAuditOk").hidden = false;
+      });
+    </script>
+  </body>
+</html>

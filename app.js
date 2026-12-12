@@ -548,7 +548,9 @@ if (contactMiniForm && formSuccess && formSuccessMailto && formSuccessWhatsapp) 
     const waIntro = i18n?.t("form.waIntro") || "Hola Mateo, te escribo desde el sitio Picante:";
     const waText = encodeURIComponent(`${waIntro}\n\n${lastSummaryText}`);
     formSuccessWhatsapp.href = `https://wa.me/573135076319?text=${waText}`;
-    trackEvent("mini_form_submit", { location: "cta_section" });
+    if (typeof window.trackLead === "function") {
+      window.trackLead("form");
+    }
     contactMiniForm.setAttribute("hidden", "");
     formSuccess.removeAttribute("hidden");
     formSuccess.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "nearest" });

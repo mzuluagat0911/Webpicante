@@ -311,6 +311,7 @@ ${faqAccordion(draft.faq)}
         <p>${t.footerLinks}</p>
       </div>
     </footer>
+    <script src="/tracking.js" defer></script>
   </body>
 </html>
 `;
