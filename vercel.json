@@ -420,5 +420,16 @@
       "destination": "/en/pulse/blog/why-competitor-outranks-you-google-maps",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/drafts/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }

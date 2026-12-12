@@ -107,3 +107,11 @@ Plan de referencia: `PLAN-SEO-wearepicante.md` (auditoría del 11 dic 2026)
 8. **Capturas Pulse** para los 3 artículos top de Maps.
 9. **Rangos de precio** borrador LATAM + presupuesto mínimo FAQ Performance.
 10. **Manual:** crear etiquetas GA4 en GTM y publicar; dimensión `lead_type` en GA4; propiedad de dominio Search Console `wearepicante.com`.
+
+## Higiene + sameAs (11 dic 2026)
+
+- `Organization.sameAs` en ~116 páginas: LinkedIn `picanteagency` + Instagram `@somos_picante` + GBP Maps (`cid=10090516917051176946`).
+- Sitemap: quitados stubs de casos (noindex) y páginas de Ignacio (vacías).
+- `robots.txt` + header Vercel: bloqueo/noindex de `/drafts/`.
+- Typo FAQ Performance (`datos reales..` → `datos reales.`).
+- GTM en stubs de casos; `tracking.js` en legales Pulse/Reportes.
