@@ -5,6 +5,7 @@ import type { Destino } from "../lib/state.js";
 import { DESTINOS } from "../types.js";
 import { searchIdeas } from "./searcher.js";
 import { publishIdea, rebuildIndex } from "./publisher.js";
+import { rewriteLowCtrTitles } from "../feedback/titleRewriter.js";
 
 const SEEDS: Record<Destino, string> = {
   picante: env.SEED_PICANTE,
@@ -47,6 +48,12 @@ async function publishDestino(destino: Destino): Promise<void> {
 /** Flujo completo: idea → redacta → genera HTML → actualiza estado + índice.
  *  Un carril que se queda sin crédito no borra al otro: ese ya quedó en disco. */
 export async function runFull(): Promise<void> {
+  // Primero: reescribe title/meta de artículos con CTR bajo (Search Console).
+  try {
+    await rewriteLowCtrTitles(false);
+  } catch (err) {
+    log.error(`[títulos] Falló: ${(err as Error).message}`);
+  }
   for (const destino of DESTINOS) {
     try {
       await publishDestino(destino);
@@ -59,6 +66,8 @@ export async function runFull(): Promise<void> {
 export async function orchestrate(command: string): Promise<void> {
   if (command === "ideas") return runIdeation();
   if (command === "run") return runFull();
+  if (command === "titulos") return rewriteLowCtrTitles(false);
+  if (command === "titulos-prueba") return rewriteLowCtrTitles(true);
   if (command === "pulse" || command === "picante") return publishDestino(command);
-  throw new Error(`Comando desconocido: "${command}". Usa: ideas | run | pulse | picante`);
+  throw new Error(`Comando desconocido: "${command}". Usa: ideas | run | pulse | picante | titulos | titulos-prueba`);
 }
