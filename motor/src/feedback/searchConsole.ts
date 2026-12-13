@@ -28,17 +28,22 @@ function inCarril(page: string, destino: Destino): boolean {
 
 async function queryGsc(): Promise<Row[] | null> {
   const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
-  if (!raw || !raw.trim()) return null; // sin credenciales → feedback desactivado
+  // Sin clave: en GitHub Actions entra por federación de identidades (ADC).
+  const adc = process.env.GOOGLE_APPLICATION_CREDENTIALS;
+  if ((!raw || !raw.trim()) && !adc) return null; // sin credenciales → feedback desactivado
   try {
-    const creds = JSON.parse(raw);
     // Import dinámico: si la dependencia no está instalada, no rompe el motor.
-    const { JWT } = await import("google-auth-library");
-    const client = new JWT({
-      email: creds.client_email,
-      key: creds.private_key,
-      scopes: ["https://www.googleapis.com/auth/webmasters.readonly"],
-    });
-    const { token } = await client.getAccessToken();
+    const { JWT, GoogleAuth } = await import("google-auth-library");
+    const scopes = ["https://www.googleapis.com/auth/webmasters.readonly"];
+    let token: string | null | undefined;
+    if (raw && raw.trim()) {
+      const creds = JSON.parse(raw);
+      const client = new JWT({ email: creds.client_email, key: creds.private_key, scopes });
+      ({ token } = await client.getAccessToken());
+    } else {
+      const auth = new GoogleAuth({ scopes });
+      token = await auth.getAccessToken();
+    }
     if (!token) return null;
 
     const url = `https://searchconsole.googleapis.com/webmasters/v3/sites/${encodeURIComponent(env.GSC_SITE_URL)}/searchAnalytics/query`;
@@ -57,6 +62,7 @@ async function queryGsc(): Promise<Row[] | null> {
       return null;
     }
     const data = (await res.json()) as { rows?: Row[] };
+    log.info(`Search Console: ${data.rows?.length ?? 0} filas de ${env.GSC_SITE_URL}.`);
     return data.rows ?? [];
   } catch (err) {
     log.warn(`Feedback de Search Console omitido: ${(err as Error).message}`);
