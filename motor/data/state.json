@@ -22,7 +22,8 @@
       "sistema de producción de contenido con IA",
       "sistema de operación de contenido",
       "MER marketing efficiency ratio",
-      "cómo diseñar una oferta"
+      "cómo diseñar una oferta",
+      "cómo distribuir el presupuesto de marketing entre canales"
     ],
     "pulse": [
       "por qué mi competencia aparece antes en Google Maps",
@@ -43,7 +44,8 @@
       "cómo responder reseñas de Google con IA",
       "cómo subir la calificación en Google Maps",
       "preguntas y respuestas de Google Business Profile",
-      "cómo leer el rendimiento de tu Perfil de Empresa de Google"
+      "cómo leer el rendimiento de tu Perfil de Empresa de Google",
+      "perfil de empresa de Google suspendido"
     ]
   },
   "published": [
@@ -511,6 +513,30 @@
       "pathEn": "/en/blog/read-google-business-profile-performance",
       "titleEn": "How to Read Your Google Business Profile Performance (and Spot Zone Loss)",
       "descriptionEn": "Learn how to read your Google Business Profile performance and spot the 3 numbers that warn Google is sending your customers to a competitor nearby."
+    },
+    {
+      "slug": "distribuir-presupuesto-marketing-entre-canales",
+      "destino": "picante",
+      "keyword": "cómo distribuir el presupuesto de marketing entre canales",
+      "date": "2026-12-13",
+      "title": "Cómo distribuir el presupuesto de marketing entre canales | Framework por impacto",
+      "description": "Framework de 3 capas (Núcleo, Apuestas, Exploración) para asignar presupuesto por impacto marginal. MER a nivel cuenta, CAC marginal a nivel canal.",
+      "path": "/blog/distribuir-presupuesto-marketing-entre-canales",
+      "pathEn": "/en/blog/distribute-marketing-budget-channels-framework",
+      "titleEn": "How to Distribute Your Marketing Budget Across Channels: An Impact-Based Framework",
+      "descriptionEn": "Allocate your marketing budget by marginal impact in 3 layers: Core, Bets, Exploration. MER rules at account level, marginal CAC at channel level."
+    },
+    {
+      "slug": "perfil-de-empresa-de-google-suspendido",
+      "destino": "pulse",
+      "keyword": "perfil de empresa de Google suspendido",
+      "date": "2026-12-13",
+      "title": "Perfil de Empresa de Google suspendido: por qué pasa y cómo recuperarlo",
+      "description": "¿Tu Perfil de Empresa de Google fue suspendido y desapareciste de Maps? Diagnóstico, causas, cómo apelar paso a paso y cómo prevenirlo.",
+      "path": "/blog/perfil-de-empresa-de-google-suspendido",
+      "pathEn": "/en/blog/google-business-profile-suspended-recovery",
+      "titleEn": "Google Business Profile Suspended: Step-by-Step Recovery Guide",
+      "descriptionEn": "Your Google Business Profile was suspended and you vanished from Maps? Here's a diagnosis tree, a cause-to-action table, and a step-by-step recovery plan."
     }
   ]
 }

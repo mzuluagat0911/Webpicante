@@ -3,345 +3,97 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.wearepicante.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.wearepicante.com/pulse</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/en/pulse</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/reportes</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios/performance-paid-media</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/performance-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/performance-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/performance-paid-media" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services/performance-paid-media</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/performance-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/performance-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/performance-paid-media" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios/contenido-con-ia</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/contenido-con-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/ai-content-production" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/contenido-con-ia" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services/ai-content-production</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/contenido-con-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/ai-content-production" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/contenido-con-ia" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios/consultoria-geo-aeo</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/consultoria-geo-aeo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/geo-aeo-consulting" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/consultoria-geo-aeo" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services/geo-aeo-consulting</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/consultoria-geo-aeo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/geo-aeo-consulting" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/consultoria-geo-aeo" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios/estrategia-branding</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/estrategia-branding" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/strategy-branding" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/estrategia-branding" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services/strategy-branding</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/estrategia-branding" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/strategy-branding" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/estrategia-branding" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/servicios/desarrollo-web</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/desarrollo-web" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/web-development" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/desarrollo-web" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/services/web-development</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/servicios/desarrollo-web" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/services/web-development" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/servicios/desarrollo-web" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/casos</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/casos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cases" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/casos" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/cases</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/casos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cases" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/casos" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cases/multi-location-reputation-case" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/cases/multi-location-reputation-case</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cases/multi-location-reputation-case" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/casos/caso-reputacion-multi-sucursal" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/auditoria-geo</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/auditoria-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/geo-audit" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/auditoria-geo" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/geo-audit</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/auditoria-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/geo-audit" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/auditoria-geo" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/calculadora-cac</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/calculadora-cac" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cac-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/calculadora-cac" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/cac-calculator</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/calculadora-cac" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/cac-calculator" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/calculadora-cac" />
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.wearepicante.com/blog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/en/blog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/pulse/blog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/en/pulse/blog</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/autores/mateo-zuluaga</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/autores/mateo-zuluaga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/authors/mateo-zuluaga" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/autores/mateo-zuluaga" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/en/authors/mateo-zuluaga</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/autores/mateo-zuluaga" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/authors/mateo-zuluaga" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/autores/mateo-zuluaga" />
   </url>
   <url>
+    <loc>https://www.wearepicante.com/autores/ignacio-aranciaga</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/autores/ignacio-aranciaga" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/authors/ignacio-aranciaga" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/autores/ignacio-aranciaga" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/authors/ignacio-aranciaga</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/autores/ignacio-aranciaga" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/authors/ignacio-aranciaga" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/autores/ignacio-aranciaga" />
+  </url>
+  <url>
     <loc>https://www.wearepicante.com/pulse/privacidad</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.wearepicante.com/pulse/terminos</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://www.wearepicante.com/reportes/privacidad</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/agentes-de-ia-en-marketing</loc>
-    <lastmod>2026-09-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate</loc>
-    <lastmod>2026-09-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google</loc>
-    <lastmod>2026-08-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands</loc>
-    <lastmod>2026-08-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/como-disenar-una-oferta</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/offer-architecture-lower-cac" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/offer-architecture-lower-cac</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/offer-architecture-lower-cac" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca</loc>
-    <lastmod>2026-08-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand</loc>
-    <lastmod>2026-08-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/contenido-citable-por-ia</loc>
-    <lastmod>2026-08-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-citable-content-anatomy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/ai-citable-content-anatomy</loc>
-    <lastmod>2026-08-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-citable-content-anatomy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar</loc>
-    <lastmod>2026-09-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale</loc>
-    <lastmod>2026-09-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento</loc>
-    <lastmod>2026-10-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/growth-loops" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/growth-loops</loc>
-    <lastmod>2026-10-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/growth-loops" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/incrementalidad-paid-media</loc>
-    <lastmod>2026-10-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/incrementality-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/incrementality-paid-media</loc>
-    <lastmod>2026-10-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/incrementality-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/blog/llms-txt-para-marcas</loc>
-    <lastmod>2026-08-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/llms-txt-for-brands" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/blog/llms-txt-for-brands</loc>
-    <lastmod>2026-08-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/llms-txt-for-brands" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
+    <loc>https://www.wearepicante.com/blog/que-es-geo</loc>
+    <lastmod>2026-07-25</lastmod>
   </url>
   <url>
     <loc>https://www.wearepicante.com/blog/medir-conversiones-chatgpt-atribucion-trafico-ia</loc>
@@ -358,46 +110,74 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/medir-conversiones-chatgpt-atribucion-trafico-ia" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media</loc>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+    <loc>https://www.wearepicante.com/blog/por-que-mi-competencia-aparece-antes-google-maps</loc>
+    <lastmod>2026-07-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/por-que-mi-competencia-aparece-antes-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/why-competitor-outranks-you-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/por-que-mi-competencia-aparece-antes-google-maps" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media</loc>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+    <loc>https://www.wearepicante.com/en/blog/why-competitor-outranks-you-google-maps</loc>
+    <lastmod>2026-07-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/por-que-mi-competencia-aparece-antes-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/why-competitor-outranks-you-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/por-que-mi-competencia-aparece-antes-google-maps" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/propuesta-de-valor-framework</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+    <loc>https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca</loc>
+    <lastmod>2026-08-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+    <loc>https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand</loc>
+    <lastmod>2026-08-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/get-chatgpt-to-recommend-your-brand" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/que-es-geo</loc>
-    <lastmod>2026-07-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/que-es-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/what-is-geo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/que-es-geo" />
+    <loc>https://www.wearepicante.com/blog/gestionar-resenas-google-multi-sucursal</loc>
+    <lastmod>2026-08-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/gestionar-resenas-google-multi-sucursal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/manage-google-reviews-multiple-locations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/gestionar-resenas-google-multi-sucursal" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/what-is-geo</loc>
-    <lastmod>2026-12-11</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/que-es-geo" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/what-is-geo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/que-es-geo" />
+    <loc>https://www.wearepicante.com/en/blog/manage-google-reviews-multiple-locations</loc>
+    <lastmod>2026-08-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/gestionar-resenas-google-multi-sucursal" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/manage-google-reviews-multiple-locations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/gestionar-resenas-google-multi-sucursal" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google</loc>
+    <lastmod>2026-08-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands</loc>
+    <lastmod>2026-08-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/appear-google-ai-overviews-system-brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-aparecer-ai-overviews-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/pedir-resenas-google-sin-que-borren-2026</loc>
+    <lastmod>2026-08-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/pedir-resenas-google-sin-que-borren-2026" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ask-google-reviews-without-deletion-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/pedir-resenas-google-sin-que-borren-2026" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/ask-google-reviews-without-deletion-2026</loc>
+    <lastmod>2026-08-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/pedir-resenas-google-sin-que-borren-2026" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ask-google-reviews-without-deletion-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/pedir-resenas-google-sin-que-borren-2026" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/blog/share-of-voice-en-ia</loc>
@@ -414,46 +194,130 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/share-of-voice-en-ia" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/sistema-de-contenido-con-ia</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-contenido-con-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-content-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-contenido-con-ia" />
+    <loc>https://www.wearepicante.com/blog/como-se-calcula-calificacion-estrellas-google</loc>
+    <lastmod>2026-08-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-se-calcula-calificacion-estrellas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-google-calculates-star-rating" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-se-calcula-calificacion-estrellas-google" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/ai-content-system</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-contenido-con-ia" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-content-system" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-contenido-con-ia" />
+    <loc>https://www.wearepicante.com/en/blog/how-google-calculates-star-rating</loc>
+    <lastmod>2026-08-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-se-calcula-calificacion-estrellas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-google-calculates-star-rating" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-se-calcula-calificacion-estrellas-google" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/sistema-de-testing-de-creativos</loc>
-    <lastmod>2026-10-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+    <loc>https://www.wearepicante.com/blog/llms-txt-para-marcas</loc>
+    <lastmod>2026-08-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/llms-txt-for-brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok</loc>
-    <lastmod>2026-10-03</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+    <loc>https://www.wearepicante.com/en/blog/llms-txt-for-brands</loc>
+    <lastmod>2026-08-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/llms-txt-for-brands" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/llms-txt-para-marcas" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/brand-storytelling-that-converts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+    <loc>https://www.wearepicante.com/blog/como-responder-resenas-negativas-google</loc>
+    <lastmod>2026-08-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-negativas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-to-respond-negative-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-negativas-google" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/blog/brand-storytelling-that-converts</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/brand-storytelling-that-converts" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+    <loc>https://www.wearepicante.com/en/blog/how-to-respond-negative-google-reviews</loc>
+    <lastmod>2026-08-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-negativas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-to-respond-negative-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-negativas-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/contenido-citable-por-ia</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-citable-content-anatomy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/ai-citable-content-anatomy</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-citable-content-anatomy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/contenido-citable-por-ia" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-elegir-categoria-google-business-profile</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-elegir-categoria-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/choose-google-business-profile-category" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-elegir-categoria-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/choose-google-business-profile-category</loc>
+    <lastmod>2026-08-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-elegir-categoria-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/choose-google-business-profile-category" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-elegir-categoria-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/agentes-de-ia-en-marketing</loc>
+    <lastmod>2026-09-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate</loc>
+    <lastmod>2026-09-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-agents-marketing-workflows-automate" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/agentes-de-ia-en-marketing" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/cada-cuanto-actualizar-google-business-profile</loc>
+    <lastmod>2026-09-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cada-cuanto-actualizar-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-often-update-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cada-cuanto-actualizar-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/how-often-update-google-business-profile</loc>
+    <lastmod>2026-09-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cada-cuanto-actualizar-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-often-update-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cada-cuanto-actualizar-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar</loc>
+    <lastmod>2026-09-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale</loc>
+    <lastmod>2026-09-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/meta-ads-account-structure-to-scale" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/estructura-campanas-meta-ads-escalar" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-auditar-competencia-google-maps</loc>
+    <lastmod>2026-09-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-auditar-competencia-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/audit-competition-google-maps-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-auditar-competencia-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/audit-competition-google-maps-checklist</loc>
+    <lastmod>2026-09-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-auditar-competencia-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/audit-competition-google-maps-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-auditar-competencia-google-maps" />
   </url>
   <url>
     <loc>https://www.wearepicante.com/blog/unit-economics-para-paid-media</loc>
@@ -470,227 +334,325 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/unit-economics-para-paid-media" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-auditar-competencia-google-maps</loc>
-    <lastmod>2026-09-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-auditar-competencia-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/audit-competition-google-maps-checklist" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-auditar-competencia-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/audit-competition-google-maps-checklist</loc>
-    <lastmod>2026-09-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-auditar-competencia-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/audit-competition-google-maps-checklist" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-auditar-competencia-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-elegir-categoria-google-business-profile</loc>
-    <lastmod>2026-08-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-elegir-categoria-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/choose-google-business-profile-category" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-elegir-categoria-google-business-profile" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/choose-google-business-profile-category</loc>
-    <lastmod>2026-08-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-elegir-categoria-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/choose-google-business-profile-category" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-elegir-categoria-google-business-profile" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-eliminar-resenas-falsas-google</loc>
-    <lastmod>2026-10-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-eliminar-resenas-falsas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/remove-fake-google-reviews" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-eliminar-resenas-falsas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/remove-fake-google-reviews</loc>
-    <lastmod>2026-10-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-eliminar-resenas-falsas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/remove-fake-google-reviews" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-eliminar-resenas-falsas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-entrar-pack-3-google-maps</loc>
-    <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-entrar-pack-3-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-maps-3-pack-how-to-rank" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-entrar-pack-3-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/google-maps-3-pack-how-to-rank</loc>
-    <lastmod>2026-09-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-entrar-pack-3-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-maps-3-pack-how-to-rank" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-entrar-pack-3-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-leer-rendimiento-perfil-google</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-leer-rendimiento-perfil-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/read-google-business-profile-performance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-leer-rendimiento-perfil-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/read-google-business-profile-performance</loc>
-    <lastmod>2026-12-05</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-leer-rendimiento-perfil-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/read-google-business-profile-performance" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-leer-rendimiento-perfil-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-responder-resenas-google</loc>
-    <lastmod>2026-08-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-responder-resenas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-to-respond-google-reviews" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-responder-resenas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/how-to-respond-google-reviews</loc>
-    <lastmod>2026-08-22</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-responder-resenas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-to-respond-google-reviews" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-responder-resenas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-se-calcula-calificacion-estrellas-google</loc>
-    <lastmod>2026-08-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-se-calcula-calificacion-estrellas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-google-calculates-star-rating" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-se-calcula-calificacion-estrellas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/how-google-calculates-star-rating</loc>
-    <lastmod>2026-08-15</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-se-calcula-calificacion-estrellas-google" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-google-calculates-star-rating" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-se-calcula-calificacion-estrellas-google" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/como-subir-calificacion-google-maps</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-subir-calificacion-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/raise-google-maps-rating" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-subir-calificacion-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/raise-google-maps-rating</loc>
-    <lastmod>2026-11-21</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/como-subir-calificacion-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/raise-google-maps-rating" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/como-subir-calificacion-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/cuantas-fotos-google-business-profile</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/cuantas-fotos-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-many-photos-google-business-profile-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/cuantas-fotos-google-business-profile" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/how-many-photos-google-business-profile-maps</loc>
-    <lastmod>2026-10-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/cuantas-fotos-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/how-many-photos-google-business-profile-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/cuantas-fotos-google-business-profile" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/cuantas-resenas-al-mes-google-maps</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/cuantas-resenas-al-mes-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-maps-reviews-per-month-ranking" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/cuantas-resenas-al-mes-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/google-maps-reviews-per-month-ranking</loc>
-    <lastmod>2026-11-07</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/cuantas-resenas-al-mes-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-maps-reviews-per-month-ranking" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/cuantas-resenas-al-mes-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/gestionar-resenas-google-multi-sucursal</loc>
-    <lastmod>2026-08-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/gestionar-resenas-google-multi-sucursal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/manage-google-reviews-multiple-locations" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/gestionar-resenas-google-multi-sucursal" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/manage-google-reviews-multiple-locations</loc>
-    <lastmod>2026-08-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/gestionar-resenas-google-multi-sucursal" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/manage-google-reviews-multiple-locations" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/gestionar-resenas-google-multi-sucursal" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/pedir-resenas-google-sin-que-borren-2026</loc>
-    <lastmod>2026-08-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/pedir-resenas-google-sin-que-borren-2026" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/ask-google-reviews-without-deletion-2026" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/pedir-resenas-google-sin-que-borren-2026" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/ask-google-reviews-without-deletion-2026</loc>
-    <lastmod>2026-08-08</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/pedir-resenas-google-sin-que-borren-2026" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/ask-google-reviews-without-deletion-2026" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/pedir-resenas-google-sin-que-borren-2026" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps</loc>
-    <lastmod>2026-07-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/why-competitor-outranks-you-google-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/why-competitor-outranks-you-google-maps</loc>
-    <lastmod>2026-07-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/why-competitor-outranks-you-google-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps" />
-  </url>
-  <url>
-    <loc>https://www.wearepicante.com/pulse/blog/por-que-mi-negocio-no-aparece-google-maps</loc>
+    <loc>https://www.wearepicante.com/blog/por-que-mi-negocio-no-aparece-google-maps</loc>
     <lastmod>2026-09-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/por-que-mi-negocio-no-aparece-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/business-not-showing-google-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/por-que-mi-negocio-no-aparece-google-maps" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/por-que-mi-negocio-no-aparece-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/business-not-showing-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/por-que-mi-negocio-no-aparece-google-maps" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/business-not-showing-google-maps</loc>
+    <loc>https://www.wearepicante.com/en/blog/business-not-showing-google-maps</loc>
     <lastmod>2026-09-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/por-que-mi-negocio-no-aparece-google-maps" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/business-not-showing-google-maps" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/por-que-mi-negocio-no-aparece-google-maps" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/por-que-mi-negocio-no-aparece-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/business-not-showing-google-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/por-que-mi-negocio-no-aparece-google-maps" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/pulse/blog/preguntas-respuestas-google-business-profile</loc>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/preguntas-respuestas-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-business-profile-qa-control" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/preguntas-respuestas-google-business-profile" />
+    <loc>https://www.wearepicante.com/blog/sistema-de-contenido-para-redes-sociales</loc>
+    <lastmod>2026-09-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-contenido-para-redes-sociales" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/social-media-content-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-contenido-para-redes-sociales" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/google-business-profile-qa-control</loc>
-    <lastmod>2026-11-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/preguntas-respuestas-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-business-profile-qa-control" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/preguntas-respuestas-google-business-profile" />
+    <loc>https://www.wearepicante.com/en/blog/social-media-content-system</loc>
+    <lastmod>2026-09-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-contenido-para-redes-sociales" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/social-media-content-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-contenido-para-redes-sociales" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/pulse/blog/rutina-reputacion-google-business-profile</loc>
+    <loc>https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps</loc>
+    <lastmod>2026-09-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-maps-3-pack-how-to-rank" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/google-maps-3-pack-how-to-rank</loc>
+    <lastmod>2026-09-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-maps-3-pack-how-to-rank" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-entrar-pack-3-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/sistema-de-testing-de-creativos</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/creative-testing-system-meta-tiktok" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-testing-de-creativos" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-responder-resenas-positivas-google</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-positivas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-to-respond-positive-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-positivas-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/how-to-respond-positive-google-reviews</loc>
+    <lastmod>2026-10-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-positivas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-to-respond-positive-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-positivas-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/incrementalidad-paid-media</loc>
+    <lastmod>2026-10-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/incrementality-paid-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/incrementality-paid-media</loc>
+    <lastmod>2026-10-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/incrementality-paid-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/incrementalidad-paid-media" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-eliminar-resenas-falsas-google</loc>
+    <lastmod>2026-10-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-eliminar-resenas-falsas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/remove-fake-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-eliminar-resenas-falsas-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/remove-fake-google-reviews</loc>
+    <lastmod>2026-10-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-eliminar-resenas-falsas-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/remove-fake-google-reviews" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-eliminar-resenas-falsas-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento</loc>
     <lastmod>2026-10-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/rutina-reputacion-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-business-profile-reputation-routine" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/rutina-reputacion-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/growth-loops" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
   </url>
   <url>
-    <loc>https://www.wearepicante.com/en/pulse/blog/google-business-profile-reputation-routine</loc>
+    <loc>https://www.wearepicante.com/en/blog/growth-loops</loc>
     <lastmod>2026-10-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/pulse/blog/rutina-reputacion-google-business-profile" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/pulse/blog/google-business-profile-reputation-routine" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/pulse/blog/rutina-reputacion-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/growth-loops" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/growth-loops-bucles-de-crecimiento" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/rutina-semanal-reputacion-google</loc>
+    <lastmod>2026-10-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/rutina-semanal-reputacion-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/weekly-google-reputation-routine" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/rutina-semanal-reputacion-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/weekly-google-reputation-routine</loc>
+    <lastmod>2026-10-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/rutina-semanal-reputacion-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/weekly-google-reputation-routine" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/rutina-semanal-reputacion-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/propuesta-de-valor-framework</loc>
+    <lastmod>2026-10-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message</loc>
+    <lastmod>2026-10-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/value-proposition-framework-brand-message" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/propuesta-de-valor-framework" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/cuantas-fotos-google-business-profile</loc>
+    <lastmod>2026-10-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cuantas-fotos-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-many-photos-google-business-profile-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cuantas-fotos-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/how-many-photos-google-business-profile-maps</loc>
+    <lastmod>2026-10-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cuantas-fotos-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/how-many-photos-google-business-profile-maps" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cuantas-fotos-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte</loc>
+    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/brand-storytelling-that-converts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/brand-storytelling-that-converts</loc>
+    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/brand-storytelling-that-converts" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/storytelling-de-marca-que-convierte" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/cuantas-resenas-al-mes-google-maps</loc>
+    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cuantas-resenas-al-mes-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-maps-reviews-per-month-ranking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cuantas-resenas-al-mes-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/google-maps-reviews-per-month-ranking</loc>
+    <lastmod>2026-11-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/cuantas-resenas-al-mes-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-maps-reviews-per-month-ranking" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/cuantas-resenas-al-mes-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/sistema-produccion-contenido-con-ia</loc>
+    <lastmod>2026-11-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-produccion-contenido-con-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-content-production-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-produccion-contenido-con-ia" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/ai-content-production-system</loc>
+    <lastmod>2026-11-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-produccion-contenido-con-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/ai-content-production-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-produccion-contenido-con-ia" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-responder-resenas-google-ia-sin-sonar-robot</loc>
+    <lastmod>2026-11-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-google-ia-sin-sonar-robot" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/respond-google-reviews-ai-without-sounding-robotic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-google-ia-sin-sonar-robot" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/respond-google-reviews-ai-without-sounding-robotic</loc>
+    <lastmod>2026-11-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-responder-resenas-google-ia-sin-sonar-robot" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/respond-google-reviews-ai-without-sounding-robotic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-responder-resenas-google-ia-sin-sonar-robot" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/sistema-de-operacion-de-contenido</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-operacion-de-contenido" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/content-operation-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-operacion-de-contenido" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/content-operation-system</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/sistema-de-operacion-de-contenido" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/content-operation-system" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/sistema-de-operacion-de-contenido" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-subir-calificacion-google-maps</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-subir-calificacion-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/raise-google-maps-rating" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-subir-calificacion-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/raise-google-maps-rating</loc>
+    <lastmod>2026-11-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-subir-calificacion-google-maps" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/raise-google-maps-rating" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-subir-calificacion-google-maps" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/mer-vs-roas-scale-paid-media" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/mer-vs-roas-escalar-paid-media" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/preguntas-respuestas-google-business-profile</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/preguntas-respuestas-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-business-profile-qa-control" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/preguntas-respuestas-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/google-business-profile-qa-control</loc>
+    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/preguntas-respuestas-google-business-profile" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-business-profile-qa-control" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/preguntas-respuestas-google-business-profile" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-disenar-una-oferta</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/offer-architecture-lower-cac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/offer-architecture-lower-cac</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/offer-architecture-lower-cac" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-disenar-una-oferta" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/como-leer-rendimiento-perfil-google</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-leer-rendimiento-perfil-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/read-google-business-profile-performance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-leer-rendimiento-perfil-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/read-google-business-profile-performance</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/como-leer-rendimiento-perfil-google" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/read-google-business-profile-performance" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/como-leer-rendimiento-perfil-google" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/distribuir-presupuesto-marketing-entre-canales</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/distribuir-presupuesto-marketing-entre-canales" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/distribute-marketing-budget-channels-framework" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/distribuir-presupuesto-marketing-entre-canales" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/distribute-marketing-budget-channels-framework</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/distribuir-presupuesto-marketing-entre-canales" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/distribute-marketing-budget-channels-framework" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/distribuir-presupuesto-marketing-entre-canales" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/blog/perfil-de-empresa-de-google-suspendido</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/perfil-de-empresa-de-google-suspendido" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-business-profile-suspended-recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/perfil-de-empresa-de-google-suspendido" />
+  </url>
+  <url>
+    <loc>https://www.wearepicante.com/en/blog/google-business-profile-suspended-recovery</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/perfil-de-empresa-de-google-suspendido" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/google-business-profile-suspended-recovery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/perfil-de-empresa-de-google-suspendido" />
   </url>
 </urlset>
