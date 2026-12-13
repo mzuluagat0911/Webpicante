@@ -18,6 +18,8 @@ on:
 # Necesario para que el robot pueda commitear los blogs a main.
 permissions:
   contents: write
+  # Para entrar a Google Cloud sin clave (federación de identidades).
+  id-token: write
 
 jobs:
   motor:
@@ -32,6 +34,12 @@ jobs:
       - name: Instalar dependencias del motor
         working-directory: motor
         run: npm install
+
+      - name: Entrar a Google Cloud sin clave (federación de identidades)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/991232998527/locations/global/workloadIdentityPools/github/providers/github
+          service_account: motor-blog-gsc@motorblog.iam.gserviceaccount.com
 
       - name: Ejecutar agentes (idean + redactan + generan HTML)
         working-directory: motor
