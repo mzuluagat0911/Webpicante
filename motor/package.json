@@ -9,6 +9,8 @@
     "generate": "tsx src/index.ts run",
     "run": "tsx src/index.ts run",
     "pulse": "tsx src/index.ts pulse",
+    "titulos": "tsx src/index.ts titulos",
+    "titulos-prueba": "tsx src/index.ts titulos-prueba",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
