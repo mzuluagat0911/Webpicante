@@ -27,5 +27,5 @@ export const env = {
   SEED_PULSE: process.env.SEED_PULSE ?? "",
   // Feedback de Search Console (opcional). Propiedad = URL-prefix con "/" final.
   // El JSON del service account va en GSC_SERVICE_ACCOUNT_JSON (se lee aparte).
-  GSC_SITE_URL: (process.env.GSC_SITE_URL ?? "https://www.wearepicante.com/").replace(/\/?$/, "/"),
+  GSC_SITE_URL: ((u: string) => (u.startsWith("sc-domain:") ? u : u.replace(/\/?$/, "/")))(process.env.GSC_SITE_URL ?? "https://www.wearepicante.com/"),
 } as const;
