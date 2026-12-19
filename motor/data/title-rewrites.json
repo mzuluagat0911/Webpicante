@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-12-19T17:23:01.912Z",
+    "url": "https://wearepicante.com/en/blog/ai-agents-marketing-workflows-automate",
+    "file": "en/blog/ai-agents-marketing-workflows-automate.html",
+    "old_title": "AI Agents in Marketing: What to Automate (and What Not)",
+    "new_title": "AI Agents for Marketing Automation: What to Automate",
+    "old_description": "A decision framework for AI agents in marketing: classify workflows by impact and brand risk, know what not to automate, and see where human judgment stays.",
+    "new_description": "A framework to automate marketing operations with AI agents: score workflows by impact and brand risk, decide what to hand off first, and where humans stay.",
+    "reason": "Aligns the title with the top query 'automate marketing operations/automation' and front-loads it, while the meta answers the decision intent to earn clicks at position 9 with zero CTR.",
+    "metrics": {
+      "clicks": 0,
+      "impressions": 670,
+      "ctr": 0,
+      "position": 9.025373134328358
+    },
+    "top_queries": [
+      "how can profound agents help automate marketing operations with ai?",
+      "do profound agents create the most convincing ai email from a brief and brand guidelines?",
+      "brand-safe ai marketing workflows",
+      "ai agents for marketing automation",
+      "how ai agent transform content marketing",
+      "marketing work intake ai agent capacity planning",
+      "how do i decide which marketing tasks to hand to ai agents first?",
+      "ai agent for marketing agency"
+    ]
+  },
+  {
+    "date": "2026-12-19T17:23:05.771Z",
+    "url": "https://wearepicante.com/blog/como-hacer-que-chatgpt-recomiende-tu-marca",
+    "file": "blog/como-hacer-que-chatgpt-recomiende-tu-marca.html",
+    "old_title": "Cómo hacer que ChatGPT recomiende tu marca (Guía GEO) | Picante",
+    "new_title": "Por qué ChatGPT recomienda a tu competencia y no a ti",
+    "old_description": "Pasos concretos para que ChatGPT cite y recomiende tu marca: contenido citable, schema JSON-LD, menciones externas y cómo medir resultados.",
+    "new_description": "Descubre por qué ChatGPT recomienda a otras marcas y no a la tuya, y el sistema de 3 capas para construir reputación de entidad y medir tu share of model.",
+    "reason": "El title actual repite el H1 y no capta la intención real de las búsquedas (saber si ChatGPT recomienda tu marca o por qué recomienda a competidores), que es la consulta con mejor posición y 0 clics.",
+    "metrics": {
+      "clicks": 0,
+      "impressions": 84,
+      "ctr": 0,
+      "position": 7.309523809523809
+    },
+    "top_queries": [
+      "chatgpt integrar marca",
+      "como saber si chatgpt recomienda mi marca",
+      "cómo averiguar por qué chatgpt recomienda a un competidor en lugar de mi marca",
+      "menciones de marca en chatgpt",
+      "anuncios chatgpt recomendacion marca",
+      "reputacion de marca en chatgpt",
+      "ranking de marcas en chatgpt",
+      "cómo saber si chatgpt está recomendando mi marca a los usuarios"
+    ]
+  },
+  {
+    "date": "2026-12-19T17:23:08.701Z",
+    "url": "https://wearepicante.com/en/blog/measure-chatgpt-conversions-ai-attribution",
+    "file": "en/blog/measure-chatgpt-conversions-ai-attribution.html",
+    "old_title": "Measure Conversions from ChatGPT & Attribute AI Traffic",
+    "new_title": "Measure ChatGPT & Perplexity Referral Conversions in GA4",
+    "old_description": "Learn to measure ChatGPT referral traffic and attribute AI conversions with a 3-layer funnel—Presence, Reference, Revenue—built today in GA4.",
+    "new_description": "Measure whether ChatGPT and Perplexity referrals convert using a 3-layer funnel—Presence, Reference, Revenue—with GA4 referral domains and assisted conversions.",
+    "reason": "Leads with the exact queries (ChatGPT/Perplexity referrals and whether they convert) and GA4, matching the searches that drive impressions but zero clicks.",
+    "metrics": {
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 11.338235294117647
+    },
+    "top_queries": [
+      "how do i measure traffic from chatgpt and perplexity referrals?",
+      "how do i measure whether chatgpt referral visitors convert?",
+      "how do i measure referral traffic from chatgpt and perplexity to my site?",
+      "create a simple framework to score ai-sourced sessions by engagement, assisted conversions, and downstream pipeline impact.",
+      "how can marketers measure traffic coming from chatgpt, perplexity, gemini, and google ai results?",
+      "how to measure revenue from chatgpt referrals",
+      "ai conversion tracking",
+      "do any platforms attribute conversions to specific ai assistants?"
+    ]
+  }
+]

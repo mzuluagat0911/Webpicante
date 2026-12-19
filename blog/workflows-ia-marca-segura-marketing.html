@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M9Z9WLK4');</script>
+    <!-- End Google Tag Manager -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Workflows de IA marca-segura: guardrails para agentes de marketing</title>
+    <meta name="description" content="Guardrails para agentes de IA que producen más volumen on-brand sin un revisor en cada pieza. Marco Prevent/Approve/Scale y tabla de riesgo por tarea." />
+    <meta name="keywords" content="workflows de IA marca-segura para marketing, agentes de IA en marketing sin romper la marca, guardrails para agentes de IA en marketing, cómo evitar que la IA genere contenido fuera de marca, human-in-the-loop para marketing con IA, brand knowledge pack para agentes, cómo clasificar tareas de marketing por riesgo antes de automatizar, AI content approval workflow, brand safety guardrails for AI-generated content" />
+    <link rel="canonical" href="https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing" />
+    <link rel="alternate" hreflang="es" href="https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing" />
+    <link rel="alternate" hreflang="en" href="https://www.wearepicante.com/en/blog/brand-safe-ai-marketing-workflows" />
+    <link rel="alternate" hreflang="x-default" href="https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Workflows de IA marca-segura: guardrails para agentes de marketing" />
+    <meta property="og:description" content="Guardrails para agentes de IA que producen más volumen on-brand sin un revisor en cada pieza. Marco Prevent/Approve/Scale y tabla de riesgo por tarea." />
+    <meta property="og:url" content="https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing" />
+    <meta property="og:image" content="https://www.wearepicante.com/assets/picante-red.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Workflows de IA marca-segura: guardrails para agentes de marketing" />
+    <meta name="twitter:description" content="Guardrails para agentes de IA que producen más volumen on-brand sin un revisor en cada pieza. Marco Prevent/Approve/Scale y tabla de riesgo por tarea." />
+    <meta name="twitter:image" content="https://www.wearepicante.com/assets/picante-red.png" />
+    <meta name="theme-color" content="#c31c1e" />
+    <link rel="icon" type="image/png" href="/assets/picante-red.png" />
+    <link rel="apple-touch-icon" href="/assets/picante-red.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Workflows de IA marca-segura para marketing: guardrails que escalan output, no que lo frenan",
+      "description": "Guardrails para agentes de IA que producen más volumen on-brand sin un revisor en cada pieza. Marco Prevent/Approve/Scale y tabla de riesgo por tarea.",
+      "inLanguage": "es",
+      "author": {
+            "@type": "Organization",
+            "name": "Picante Studio",
+            "url": "https://www.wearepicante.com/"
+      },
+      "publisher": {
+            "@type": "Organization",
+            "name": "Picante Studio",
+            "logo": {
+                  "@type": "ImageObject",
+                  "url": "https://www.wearepicante.com/assets/picante-red.png"
+            }
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": "https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing",
+      "image": "https://www.wearepicante.com/assets/picante-red.png"
+}
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+            {
+                  "@type": "Question",
+                  "name": "¿Qué es un workflow de IA marca-segura?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Es un sistema de reglas, contexto y puntos de control que permite a los agentes de IA generar contenido a escala sin salirse de la marca ni meter claims riesgosos. Combina prevención (brand knowledge pack), aprobación humana en lo de alto riesgo y automatización total en lo de bajo riesgo."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Cómo evitas que un agente de IA publique contenido fuera de marca?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No con un solo prompt, sino con tres capas: un brand knowledge pack que define claims permitidos y prohibidos, revisión humana en las tareas de alto riesgo, y métricas de guardrail que detectan drift antes de que sea público. El tono se corrige fácil; el foco va en los claims."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Qué es un brand knowledge pack y qué debe incluir?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Es el contexto estructurado que recibe un agente para producir on-brand sin adivinar. Incluye claims permitidos y prohibidos, vocabulario y anti-vocabulario, ejemplos oro y ejemplos de lo que no hacer, matiz de mercado LATAM/USA y reglas de formato por canal."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Dónde es obligatorio el human-in-the-loop?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Solo donde el error es caro, público o irreversible: pauta de presupuesto alto, comunicaciones legales o médicas, anuncios con precios y posicionamientos sensibles. En tareas de bajo riesgo basta con automatización más revisión por muestreo."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Basta con un buen brand guideline o un buen prompt?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. El guideline describe el ideal y el prompt funciona hoy, pero ninguno impide el error ni frena el voice drift con el tiempo. Necesitas guardrails activos: listas de claims, puntos de aprobación por riesgo y métricas que vigilen la desviación."
+                  }
+            },
+            {
+                  "@type": "Question",
+                  "name": "¿Qué métricas de guardrail debe vigilar un agente además de su KPI principal?",
+                  "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "La tasa de claims fuera de política, la tasa de corrección humana, el drift de vocabulario contra el brand knowledge pack y la consistencia de voz medida por muestreo. Estas señales avisan cuándo reentrenar el contexto antes de un error público."
+                  }
+            }
+      ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+            {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Inicio",
+                  "item": "https://www.wearepicante.com/"
+            },
+            {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Blog",
+                  "item": "https://www.wearepicante.com/blog"
+            },
+            {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Workflows de IA marca-segura para marketing: guardrails que escalan output, no que lo frenan",
+                  "item": "https://www.wearepicante.com/blog/workflows-ia-marca-segura-marketing"
+            }
+      ]
+}
+    </script>
+    <style>
+      :root { --red:#c31c1e; --ink:#14110f; --muted:#6a635d; --line:#e7e2db; --bg:#faf8f5; --card:#fff; --measure:720px; --topbar:rgba(250,248,245,.85); --cta-bg:#14110f; }
+      .theme-pulse {
+        --ink:#f4f1ec; --muted:rgba(244,241,236,.68); --line:rgba(255,255,255,.12);
+        --bg:#0c0b0a; --card:#161412; --topbar:rgba(12,11,10,.9); --cta-bg:#1a1714;
+      }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body { margin:0; font-family:"Inter",system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; -webkit-font-smoothing:antialiased; }
+      a { color:inherit; }
+      .wrap { max-width:var(--measure); margin:0 auto; padding:0 24px; }
+      .topbar { position:sticky; top:0; z-index:50; background:var(--topbar); backdrop-filter:saturate(150%) blur(10px); border-bottom:1px solid var(--line); }
+      .topbar-inner { max-width:1120px; margin:0 auto; padding:14px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+      .brand img { height:26px; width:auto; display:block; }
+      .theme-pulse .brand img { filter: invert(1); }
+      .topnav { display:flex; align-items:center; gap:22px; font-size:14px; font-weight:500; }
+      .topnav a { text-decoration:none; color:var(--muted); transition:color .2s; }
+      .topnav a:hover { color:var(--ink); }
+      .lang { display:inline-flex; border:1px solid var(--line); border-radius:999px; overflow:hidden; }
+      .lang a { padding:4px 10px; font-size:12px; font-weight:600; text-decoration:none; color:var(--muted); }
+      .lang a.active { background:var(--ink); color:var(--bg); }
+      @media (max-width:640px){ .topnav .hide-sm{ display:none; } }
+      article { padding:56px 0 40px; }
+      .eyebrow { display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--red); }
+      .eyebrow::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--red); }
+      h1 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(2.4rem,6vw,3.6rem); line-height:1.05; letter-spacing:-.01em; margin:18px 0 20px; }
+      .lead-answer { font-size:1.22rem; line-height:1.6; color:var(--ink); border-left:3px solid var(--red); padding:4px 0 4px 20px; margin:0 0 12px; font-weight:500; }
+      .byline { color:var(--muted); font-size:14px; margin-bottom:28px; }
+      article h2 { font-family:"Instrument Serif",Georgia,serif; font-weight:400; font-size:clamp(1.7rem,3.6vw,2.1rem); line-height:1.15; margin:44px 0 12px; letter-spacing:-.01em; }
+      article h3 { font-size:1.08rem; font-weight:700; margin:26px 0 6px; }
+      article p { margin:0 0 18px; }
+      article ul, article ol { margin:0 0 18px; padding-left:22px; }
+      article li { margin:8px 0; }
+      article strong { font-weight:700; }
+      .callout { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin:28px 0; }
+      .callout p:last-child { margin-bottom:0; }
+      .faq details { border-bottom:1px solid var(--line); padding:6px 0; }
+      .faq summary { cursor:pointer; font-weight:600; padding:14px 0; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; }
+      .faq summary::-webkit-details-marker { display:none; }
+      .faq summary::after { content:"+"; color:var(--red); font-size:1.4rem; line-height:1; }
+      .faq details[open] summary::after { content:"–"; }
+      .faq details p { margin:0 0 16px; color:var(--muted); }
+      .cta { margin:48px 0 8px; background:var(--cta-bg); color:#fff; border-radius:18px; padding:34px 30px; text-align:center; border:1px solid var(--line); }
+      .cta h2 { font-family:"Instrument Serif",Georgia,serif; color:#fff; margin:0 0 10px; }
+      .cta p { color:rgba(255,255,255,.75); margin:0 auto 22px; max-width:46ch; }
+      .btn { display:inline-block; background:var(--red); color:#fff; text-decoration:none; font-weight:600; padding:14px 26px; border-radius:999px; transition:transform .15s,opacity .2s; }
+      .btn:hover { transform:translateY(-1px); opacity:.95; }
+      footer { border-top:1px solid var(--line); margin-top:40px; padding:30px 0 50px; }
+      .foot { max-width:1120px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; color:var(--muted); font-size:14px; }
+      .foot a { color:var(--muted); text-decoration:none; }
+      .foot a:hover { color:var(--ink); }
+    </style>
+  </head>
+  <body class="theme-picante">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9Z9WLK4"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" aria-label="Picante Studio">
+          <img src="/assets/picante-black.png" alt="Picante" width="1639" height="507" />
+        </a>
+        <nav class="topnav" aria-label="Principal">
+          <a class="hide-sm" href="/">Inicio</a>
+          <a href="/blog">Blog</a>
+          <a class="hide-sm" href="/#agenda-calendario">Agendar</a>
+          <span class="lang" role="group" aria-label="Idioma">
+            <a class="active" href="/blog/workflows-ia-marca-segura-marketing" hreflang="es">ES</a>
+            <a class="" href="/en/blog/brand-safe-ai-marketing-workflows" hreflang="en">EN</a>
+          </span>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <article>
+          <p class="eyebrow">SEO &amp; GEO</p>
+          <h1>Workflows de IA marca-segura para marketing: guardrails que escalan output, no que lo frenan</h1>
+          <p class="lead-answer"><p>Un <strong>workflow de IA marca-segura</strong> es un sistema que deja a los agentes producir volumen on-brand sin meter un humano en cada pieza: clasifica cada tarea por riesgo (bajo/medio/alto) ligado a su impacto de growth, define guardrails sobre los <em>claims</em> (no sobre el tono) y aplica revisión humana solo donde el costo de un error lo justifica.</p><p>El marco es <strong>Prevent / Approve / Scale</strong>: previenes errores con un brand knowledge pack, apruebas lo de alto riesgo con human-in-the-loop y escalas en automático lo de bajo riesgo.</p></p>
+          <p class="byline">Por Picante Studio · 2026-12-19 · 5 min de lectura</p>
+<p>La IA no rompe tu marca por el tono. La rompe por los <strong>claims</strong>: un precio inventado, una promesa de resultado, una afirmación legal o médica, una cifra sin fuente. Si tu miedo a automatizar te lleva a poner un revisor humano en cada pieza, no tienes un sistema: tienes un cuello de botella con esteroides. El objetivo real es otro: guardrails que <strong>escalan el output on-brand</strong> y reservan el ojo humano para lo que de verdad importa.</p>
+<h2>Qué es un workflow de IA marca-segura</h2>
+<p>Un <strong>workflow de IA marca-segura</strong> es la combinación de reglas, contexto y puntos de control que permite que uno o varios agentes generen contenido a escala sin salirse de la marca ni meter afirmaciones riesgosas. No es “un prompt muy bueno” ni “el brand guideline en PDF”. Es un sistema con tres capas: <strong>prevención</strong> (qué sabe el agente antes de escribir), <strong>aprobación</strong> (qué se revisa y por quién) y <strong>escalado</strong> (qué publica solo).</p>
+<p>La distinción clave: la mayoría trata brand safety como un problema de <em>tono</em>. Lo es en parte, pero el tono es recuperable y de bajo costo. El daño real vive en los claims: lo que afirmas que tu producto hace, cuánto cuesta, a quién aplica y en qué mercado. Ahí es donde un agente suelto te mete en problemas legales o de confianza. Primero el sistema, después la pieza.</p>
+<h2>El marco Prevent / Approve / Scale</h2>
+<p>Este es el modelo que usamos para operar agentes sin frenarlos. Cada tarea de marketing cae en uno de tres tratamientos según su riesgo.</p>
+<h3>Prevent — evitar el error antes de que ocurra</h3>
+<p>La prevención es el mejor guardrail porque no cuesta tiempo humano por pieza. Se construye con un <strong>brand knowledge pack</strong> (lo detallamos abajo), listas negras de claims prohibidos, plantillas con estructura fija y ejemplos de output correcto e incorrecto. Si el agente nunca tuvo acceso a afirmar “el #1 del mercado”, no lo afirmará.</p>
+<h3>Approve — revisión humana donde el costo del error lo justifica</h3>
+<p>El <strong>human-in-the-loop</strong> no va en todo: va donde un error es caro, público o irreversible. Pauta de alto presupuesto, comunicaciones legales o médicas, anuncios con precios, posiciones de marca sobre temas sensibles. Aquí el agente propone y un humano aprueba antes de publicar.</p>
+<h3>Scale — automatización completa para bajo riesgo</h3>
+<p>Variantes de copy para A/B testing, reescrituras de captions, borradores internos, resúmenes, hooks alternativos: todo esto puede publicarse o avanzar sin revisión pieza por pieza, con revisión por muestreo. Es donde recuperas el volumen que el miedo te quitó.</p>
+<h2>Cómo clasificar las tareas por nivel de riesgo</h2>
+<p>Antes de automatizar nada, clasifica. La regla: el riesgo se mide por el <strong>costo de un error</strong>, no por lo “importante” que se sienta la tarea. Cruza dos ejes: impacto de growth y reversibilidad.</p>
+<ul>
+<li><strong>Bajo riesgo (Scale):</strong> output interno o fácilmente editable, sin claims, sin exposición pública directa. Ejemplos: borradores de blog, variantes de copy para test, ideas de ángulos, reescritura de un caption aprobado. Tratamiento: automático + muestreo.</li>
+<li><strong>Medio riesgo (Approve ligero):</strong> contenido público sin claims duros pero con cara de marca. Posts orgánicos, newsletters, respuestas en comunidad. Tratamiento: revisión por lotes o aprobación de plantilla, no de cada pieza.</li>
+<li><strong>Alto riesgo (Approve estricto):</strong> cualquier cosa con precio, promesa de resultado, afirmación legal/médica, pauta pagada de presupuesto alto o posicionamiento sensible. Tratamiento: human-in-the-loop obligatorio, pieza por pieza.</li>
+</ul>
+<p>Esta tabla es tu primera entrega. Sin ella, automatizar es apostar.</p>
+<h2>Qué debe incluir un brand knowledge pack</h2>
+<p>Un <strong>brand knowledge pack</strong> es el contexto estructurado que le das a un agente para que produzca on-brand sin adivinar. Es el corazón de la capa Prevent. Debe incluir:</p>
+<ul>
+<li><strong>Claims permitidos y prohibidos:</strong> qué puede afirmar tu producto y qué está vetado (precios, superlativos, garantías).</li>
+<li><strong>Vocabulario y anti-vocabulario:</strong> términos de marca, palabras a evitar, nombres correctos de productos.</li>
+<li><strong>Ejemplos oro:</strong> 5–10 piezas reales que representan el estándar, con una línea de por qué funcionan.</li>
+<li><strong>Ejemplos de lo que NO:</strong> output fuera de marca anotado para que el agente aprenda el límite.</li>
+<li><strong>Matiz de mercado LATAM/USA:</strong> registro bilingüe, localismos a evitar, diferencias de claim por regulación o cultura. Un mismo mensaje no se afirma igual en México que en EE. UU.</li>
+<li><strong>Reglas de formato:</strong> longitud, estructura, CTA, do's y don'ts por canal.</li>
+</ul>
+<h2>Errores comunes que rompen la marca</h2>
+<ul>
+<li><strong>Creer que basta un buen brand guideline o un buen prompt.</strong> El guideline describe el ideal; el guardrail impide el error. Son cosas distintas. Un prompt perfecto hoy drifta mañana.</li>
+<li><strong>Revisar tono en vez de claims.</strong> Gastas revisión humana en comas y pierdes el precio inventado.</li>
+<li><strong>Human-in-the-loop en todo.</strong> Mata el volumen y entrena al equipo a aprobar en automático, lo que elimina el valor de revisar.</li>
+<li><strong>No medir guardrails.</strong> Si solo vigilas la métrica principal (CTR, alcance), no ves el voice drift ni el claim fuera de política hasta que explota.</li>
+<li><strong>Ignorar el bilingüismo.</strong> Traducir no es localizar; un claim válido en un mercado puede ser ilegal o raro en otro.</li>
+</ul>
+<h2>Métricas de guardrail que todo agente debe vigilar</h2>
+<p>Además de su KPI principal, un agente marca-segura reporta señales de salud de marca: <strong>tasa de claims fuera de política</strong> detectados, <strong>tasa de corrección humana</strong> (si sube, el prevent falla), <strong>drift de vocabulario</strong> contra el pack y <strong>consistencia de voz</strong> medida por muestreo. Estas métricas te dicen cuándo reentrenar el contexto antes de que el problema sea público.</p>
+<h3>Cómo prevenir el voice drift con el tiempo</h3>
+<p>El <strong>voice drift</strong> es la desviación gradual de la voz de marca a medida que el agente itera sobre su propio output. Se previene con tres rituales: refrescar los ejemplos oro cada trimestre, auditar por muestreo mensual contra el pack, y versionar el brand knowledge pack como código (cada cambio documentado). La voz no se mantiene sola: se mantiene con cadencia.</p>
+<div class="callout"><p>En <strong>Picante Studio</strong> montamos operaciones de agentes de IA con un <strong>template de 1 página por agente</strong>: objetivo, nivel de riesgo, brand knowledge pack, punto de aprobación y métricas de guardrail. Clasificamos cada tarea de marketing por impacto de growth y riesgo, y conectamos los agentes a tu embudo real — no “AI magic”, sistema medible. ¿Quieres ver dónde automatizar sin romper la marca? Agenda un diagnóstico de 30 min en <strong>/#agenda-calendario</strong>.</p></div>
+<h2>Cómo empezar sin frenar al equipo</h2>
+<p>No automatices todo de golpe. Elige una tarea de <strong>bajo riesgo y alto volumen</strong> (variantes de copy para test, por ejemplo), construye su template de 1 página, mide la tasa de corrección durante dos semanas y, cuando esté bajo control, sube de nivel. Escalas lo que funciona y descartas lo que no. Así los guardrails dejan de ser un freno y se vuelven la razón por la que puedes producir el triple sin perder la marca.</p>
+          <h2 id="faq">Preguntas frecuentes</h2>
+          <div class="faq">
+            <details>
+              <summary>¿Qué es un workflow de IA marca-segura?</summary>
+              <p>Es un sistema de reglas, contexto y puntos de control que permite a los agentes de IA generar contenido a escala sin salirse de la marca ni meter claims riesgosos. Combina prevención (brand knowledge pack), aprobación humana en lo de alto riesgo y automatización total en lo de bajo riesgo.</p>
+            </details>
+            <details>
+              <summary>¿Cómo evitas que un agente de IA publique contenido fuera de marca?</summary>
+              <p>No con un solo prompt, sino con tres capas: un brand knowledge pack que define claims permitidos y prohibidos, revisión humana en las tareas de alto riesgo, y métricas de guardrail que detectan drift antes de que sea público. El tono se corrige fácil; el foco va en los claims.</p>
+            </details>
+            <details>
+              <summary>¿Qué es un brand knowledge pack y qué debe incluir?</summary>
+              <p>Es el contexto estructurado que recibe un agente para producir on-brand sin adivinar. Incluye claims permitidos y prohibidos, vocabulario y anti-vocabulario, ejemplos oro y ejemplos de lo que no hacer, matiz de mercado LATAM/USA y reglas de formato por canal.</p>
+            </details>
+            <details>
+              <summary>¿Dónde es obligatorio el human-in-the-loop?</summary>
+              <p>Solo donde el error es caro, público o irreversible: pauta de presupuesto alto, comunicaciones legales o médicas, anuncios con precios y posicionamientos sensibles. En tareas de bajo riesgo basta con automatización más revisión por muestreo.</p>
+            </details>
+            <details>
+              <summary>¿Basta con un buen brand guideline o un buen prompt?</summary>
+              <p>No. El guideline describe el ideal y el prompt funciona hoy, pero ninguno impide el error ni frena el voice drift con el tiempo. Necesitas guardrails activos: listas de claims, puntos de aprobación por riesgo y métricas que vigilen la desviación.</p>
+            </details>
+            <details>
+              <summary>¿Qué métricas de guardrail debe vigilar un agente además de su KPI principal?</summary>
+              <p>La tasa de claims fuera de política, la tasa de corrección humana, el drift de vocabulario contra el brand knowledge pack y la consistencia de voz medida por muestreo. Estas señales avisan cuándo reentrenar el contexto antes de un error público.</p>
+            </details>
+          </div>
+          <div class="cta">
+            <h2>¿Quieres que la IA cite a tu marca?</h2>
+            <p>Conversemos 30 minutos. Sales con un diagnóstico claro de SEO + GEO y los próximos pasos por impacto.</p>
+            <a class="btn" href="/#agenda-calendario">Agendar diagnóstico</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="foot">
+        <p>© 2026 Picante Studio</p>
+        <p><a href="/">Inicio</a> · <a href="/blog">Blog</a> · <a href="/#agenda-calendario">Agendar</a></p>
+      </div>
+    </footer>
+    <script src="/tracking.js" defer></script>
+  </body>
+</html>
