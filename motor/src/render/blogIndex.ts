@@ -1,4 +1,5 @@
 import type { Destino, PublishedPost } from "../lib/state.js";
+import { finalPath } from "../lib/paths.js";
 
 type IndexLang = "es" | "en";
 
@@ -80,26 +81,29 @@ const COPY = {
 } as const;
 
 function postsFor(posts: PublishedPost[], destino: Destino, lang: IndexLang) {
-  return posts
-    .filter((p) => p.destino === destino)
-    .slice()
-    .reverse()
-    .map((p) => {
-      if (lang === "en" && p.pathEn) {
-        return {
-          href: p.pathEn,
-          title: p.titleEn ?? p.title,
-          description: p.descriptionEn ?? p.description,
-          date: p.date,
-        };
-      }
-      return {
-        href: p.path,
+  const seen = new Set<string>();
+  const cards = [];
+  for (const p of posts.filter((item) => item.destino === destino).slice().reverse()) {
+    const href = finalPath(lang === "en" && p.pathEn ? p.pathEn : p.path);
+    if (seen.has(href)) continue;
+    seen.add(href);
+    if (lang === "en" && p.pathEn) {
+      cards.push({
+        href,
+        title: p.titleEn ?? p.title,
+        description: p.descriptionEn ?? p.description,
+        date: p.date,
+      });
+    } else {
+      cards.push({
+        href,
         title: p.title,
         description: p.description,
         date: p.date,
-      };
-    });
+      });
+    }
+  }
+  return cards;
 }
 
 /** Índice completo /blog o /pulse/blog (y versiones EN). */

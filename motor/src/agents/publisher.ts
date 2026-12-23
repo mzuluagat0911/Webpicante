@@ -58,17 +58,19 @@ export async function publishIdea(destino: Destino, idea: Idea): Promise<Publish
     writeDraft(destino, idea, "en"),
   ]);
 
-  const esPath = `/blog/${es.slug}`;
-  const enPath = `/en/blog/${en.slug}`;
+  const esPath = destino === "pulse" ? `/pulse/blog/${es.slug}` : `/blog/${es.slug}`;
+  const enPath = destino === "pulse" ? `/en/pulse/blog/${en.slug}` : `/en/blog/${en.slug}`;
+  const esDir = destino === "pulse" ? "pulse/blog" : "blog";
+  const enDir = destino === "pulse" ? "en/pulse/blog" : "en/blog";
   const ctx = { siteUrl: env.SITE_URL, esPath, enPath };
 
   const esHtml = renderArticle(toArticle(destino, "es", es, date), ctx);
   const enHtml = renderArticle(toArticle(destino, "en", en, date), ctx);
 
-  mkdirSync(join(REPO_ROOT, "blog"), { recursive: true });
-  mkdirSync(join(REPO_ROOT, "en", "blog"), { recursive: true });
-  writeFileSync(join(REPO_ROOT, "blog", `${es.slug}.html`), esHtml, "utf8");
-  writeFileSync(join(REPO_ROOT, "en", "blog", `${en.slug}.html`), enHtml, "utf8");
+  mkdirSync(join(REPO_ROOT, esDir), { recursive: true });
+  mkdirSync(join(REPO_ROOT, enDir), { recursive: true });
+  writeFileSync(join(REPO_ROOT, esDir, `${es.slug}.html`), esHtml, "utf8");
+  writeFileSync(join(REPO_ROOT, enDir, `${en.slug}.html`), enHtml, "utf8");
   log.ok(`[${destino}] Publicado: ${esPath} + ${enPath}`);
 
   return {

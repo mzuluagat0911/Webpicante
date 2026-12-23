@@ -56,9 +56,12 @@
       "destino": "picante",
       "keyword": "qué es GEO",
       "date": "2026-07-25",
-      "title": "Qué es GEO y cómo aparecer en ChatGPT y la IA de Google | Picante Studio",
+      "title": "Qué es GEO: guía de una Agencia GEO para aparecer en ChatGPT",
       "description": "GEO (Generative Engine Optimization) es optimizar tu contenido para que ChatGPT, Perplexity y las respuestas de IA de Google te citen. Guía práctica para marcas.",
-      "path": "/blog/que-es-geo"
+      "path": "/blog/que-es-geo",
+      "pathEn": "/en/blog/what-is-geo",
+      "titleEn": "What is GEO and How to Appear in ChatGPT & Google AI | Picante Studio",
+      "descriptionEn": "GEO (Generative Engine Optimization) is optimizing your content so ChatGPT, Perplexity, and Google AI Overviews cite your brand. Practical guide for brands."
     },
     {
       "slug": "medir-conversiones-chatgpt-atribucion-trafico-ia",
@@ -69,7 +72,7 @@
       "description": "Aprende a medir conversiones desde ChatGPT y la atribución de tráfico de IA con un funnel de 3 capas: Presencia, Referencia e Ingreso. Montado en GA4.",
       "path": "/blog/medir-conversiones-chatgpt-atribucion-trafico-ia",
       "pathEn": "/en/blog/measure-chatgpt-conversions-ai-attribution",
-      "titleEn": "Measure ChatGPT & Perplexity Referral Conversions in GA4",
+      "titleEn": "Measure ChatGPT Conversions: Perplexity and AI Attribution in GA4",
       "descriptionEn": "Measure whether ChatGPT and Perplexity referrals convert using a 3-layer funnel—Presence, Reference, Revenue—with GA4 referral domains and assisted conversions."
     },
     {
@@ -79,8 +82,8 @@
       "date": "2026-07-26",
       "title": "Por qué tu competencia te gana en Google Maps (y cómo recuperarlo)",
       "description": "Tu competencia rankea mejor en Maps por relevancia, distancia y prominencia. Aprende a auditarla en 20 minutos y a cerrar la brecha para recuperar clientes.",
-      "path": "/blog/por-que-mi-competencia-aparece-antes-google-maps",
-      "pathEn": "/en/blog/why-competitor-outranks-you-google-maps",
+      "path": "/pulse/blog/por-que-mi-competencia-aparece-antes-google-maps",
+      "pathEn": "/en/pulse/blog/why-competitor-outranks-you-google-maps",
       "titleEn": "Why Your Competitor Outranks You on Google Maps (and How to Win Back Those Customers)",
       "descriptionEn": "Your competitor ranks higher on Google Maps because of relevance, distance and prominence. Learn how to audit them in 20 minutes and close the gap."
     },
@@ -89,7 +92,7 @@
       "destino": "picante",
       "keyword": "cómo hacer que ChatGPT recomiende tu marca",
       "date": "2026-08-01",
-      "title": "Por qué ChatGPT recomienda a tu competencia y no a ti",
+      "title": "Cómo hacer que ChatGPT recomiende tu marca",
       "description": "Descubre por qué ChatGPT recomienda a otras marcas y no a la tuya, y el sistema de 3 capas para construir reputación de entidad y medir tu share of model.",
       "path": "/blog/como-hacer-que-chatgpt-recomiende-tu-marca",
       "pathEn": "/en/blog/get-chatgpt-to-recommend-your-brand",
@@ -103,8 +106,8 @@
       "date": "2026-08-01",
       "title": "Cómo gestionar reseñas de Google en negocio multi-sucursal",
       "description": "Sistema operativo para gestionar reseñas de Google en varias sucursales: criterio de tono único, matriz de roles, ritual semanal de 20 min y semáforo por local.",
-      "path": "/blog/gestionar-resenas-google-multi-sucursal",
-      "pathEn": "/en/blog/manage-google-reviews-multiple-locations",
+      "path": "/pulse/blog/gestionar-resenas-google-multi-sucursal",
+      "pathEn": "/en/pulse/blog/manage-google-reviews-multiple-locations",
       "titleEn": "How to Manage Google Reviews Across Multiple Locations",
       "descriptionEn": "A weekly operating system to manage Google reviews across all your locations: one tone, a clear role matrix, and a 20-minute reputation ritual."
     },
@@ -127,8 +130,8 @@
       "date": "2026-08-08",
       "title": "Cómo pedir reseñas en Google sin que te las borren (regla 2026)",
       "description": "Guía 2026 para pedir reseñas en Google sin sanción: qué sí y qué no, guion compliant, ritual de 20 min y cómo hacerlo parejo en varias sucursales.",
-      "path": "/blog/pedir-resenas-google-sin-que-borren-2026",
-      "pathEn": "/en/blog/ask-google-reviews-without-deletion-2026",
+      "path": "/pulse/blog/pedir-resenas-google-sin-que-borren-2026",
+      "pathEn": "/en/pulse/blog/ask-google-reviews-without-deletion-2026",
       "titleEn": "How to Ask for Google Reviews Without Getting Them Deleted (2026 Rule)",
       "descriptionEn": "Google now bans review gating and enforces it. Here's the safe way to ask for reviews across all your locations without deletions or profile restrictions."
     },
@@ -151,8 +154,8 @@
       "date": "2026-08-15",
       "title": "Cómo se calcula la calificación de estrellas en Google (no es un promedio simple)",
       "description": "Cómo se calcula la calificación de estrellas en Google: pesa recencia, volumen, actividad y filtrado. Matemática y ritual para subir de 4.3 a 4.5.",
-      "path": "/blog/como-se-calcula-calificacion-estrellas-google",
-      "pathEn": "/en/blog/how-google-calculates-star-rating",
+      "path": "/pulse/blog/como-se-calcula-calificacion-estrellas-google",
+      "pathEn": "/en/pulse/blog/how-google-calculates-star-rating",
       "titleEn": "How Google Calculates Your Star Rating (Not a Simple Average)",
       "descriptionEn": "Your Google star rating isn't a plain average. Learn how volume, recency and filtering affect it, plus the math to move from 4.3 to 4.5."
     },
@@ -175,8 +178,8 @@
       "date": "2026-08-22",
       "title": "Cómo responder reseñas negativas en Google: guía y plantillas",
       "description": "Guía práctica para responder reseñas negativas en Google: framework por tipo de queja, plantillas listas para pegar, SLA, roles y tono multi-sucursal.",
-      "path": "/blog/como-responder-resenas-negativas-google",
-      "pathEn": "/en/blog/how-to-respond-negative-google-reviews",
+      "path": "/pulse/blog/como-responder-resenas-google",
+      "pathEn": "/en/pulse/blog/how-to-respond-google-reviews",
       "titleEn": "How to Respond to Negative Google Reviews: Guide and Templates by Complaint Type",
       "descriptionEn": "Learn how to respond to negative Google reviews by complaint type. Copy-paste templates, response SLAs, roles, and multi-location tone consistency."
     },
@@ -199,8 +202,8 @@
       "date": "2026-08-29",
       "title": "Cómo elegir la categoría en Google Business Profile (y espiar la de tu competencia)",
       "description": "Aprende cómo elegir la categoría en Google Business Profile, leer la de tu competencia en Maps y cerrar la brecha sin arriesgar una suspensión.",
-      "path": "/blog/como-elegir-categoria-google-business-profile",
-      "pathEn": "/en/blog/choose-google-business-profile-category",
+      "path": "/pulse/blog/como-elegir-categoria-google-business-profile",
+      "pathEn": "/en/pulse/blog/choose-google-business-profile-category",
       "titleEn": "How to Choose the Right Google Business Profile Category (And Reverse-Engineer Your Competitor's)",
       "descriptionEn": "Your primary category is the single biggest lever for Maps relevance. Learn how to choose it, reverse-engineer your competitor's, and close the gap."
     },
@@ -213,7 +216,7 @@
       "description": "Marco de decisión para clasificar workflows por impacto × riesgo: qué automatizar con agentes de IA, qué NO delegar y cómo medirlo en marketing.",
       "path": "/blog/agentes-de-ia-en-marketing",
       "pathEn": "/en/blog/ai-agents-marketing-workflows-automate",
-      "titleEn": "AI Agents for Marketing Automation: What to Automate",
+      "titleEn": "AI Agents for Marketing Automation: Brand-Safe Workflows",
       "descriptionEn": "A framework to automate marketing operations with AI agents: score workflows by impact and brand risk, decide what to hand off first, and where humans stay."
     },
     {
@@ -223,8 +226,8 @@
       "date": "2026-09-05",
       "title": "¿Cada cuánto actualizar tu Google Business Profile? Rutina real",
       "description": "Rutina diaria, semanal y mensual para actualizar tu Google Business Profile con tiempos y roles. Evita caer en Maps por inactividad.",
-      "path": "/blog/cada-cuanto-actualizar-google-business-profile",
-      "pathEn": "/en/blog/how-often-update-google-business-profile",
+      "path": "/pulse/blog/rutina-reputacion-google-business-profile",
+      "pathEn": "/en/pulse/blog/google-business-profile-reputation-routine",
       "titleEn": "How Often to Update Your Google Business Profile: The Real Routine",
       "descriptionEn": "How often to update your Google Business Profile: a daily, weekly and monthly routine with time estimates and a multi-location view to hold your top 3 spot."
     },
@@ -247,8 +250,8 @@
       "date": "2026-09-12",
       "title": "Cómo auditar a tu competencia en Google Maps: checklist 2025",
       "description": "Auditoría de zona en 20 minutos: 7 señales medibles (ritmo de reseñas, categorías, fotos) para saber por qué un competidor te gana en Google Maps.",
-      "path": "/blog/como-auditar-competencia-google-maps",
-      "pathEn": "/en/blog/audit-competition-google-maps-checklist",
+      "path": "/pulse/blog/como-auditar-competencia-google-maps",
+      "pathEn": "/en/pulse/blog/audit-competition-google-maps-checklist",
       "titleEn": "How to Audit Your Competition on Google Maps: 7-Signal Checklist",
       "descriptionEn": "Audit your local competition on Google Maps in 20 minutes. A 7-signal checklist focused on review velocity, categories, photos and ranking trend."
     },
@@ -271,22 +274,22 @@
       "date": "2026-09-20",
       "title": "Por qué mi negocio no aparece en Google Maps: 9 razones y solución",
       "description": "¿Tu negocio no aparece en Google Maps? Aquí las 9 razones reales por zona y un checklist de 20 minutos para volver a salir en el mapa.",
-      "path": "/blog/por-que-mi-negocio-no-aparece-google-maps",
-      "pathEn": "/en/blog/business-not-showing-google-maps",
+      "path": "/pulse/blog/por-que-mi-negocio-no-aparece-google-maps",
+      "pathEn": "/en/pulse/blog/business-not-showing-google-maps",
       "titleEn": "Why My Business Doesn't Show Up on Google Maps: 9 Real Reasons + Fixes",
       "descriptionEn": "Your business not showing on Google Maps? Visibility isn't yes/no — it depends on where the customer is. 9 real reasons and a 20-minute fix checklist."
     },
     {
-      "slug": "sistema-de-contenido-para-redes-sociales",
+      "slug": "sistema-de-contenido-con-ia",
       "destino": "picante",
       "keyword": "sistema de contenido para redes sociales",
       "date": "2026-09-26",
-      "title": "Sistema de contenido para redes sociales: cronograma, cadencia y roles",
-      "description": "Un sistema de contenido para redes sociales tiene 4 capas: pilares, cadencia por canal, roles y medición. Aprende a operarlo con IA y escalar lo que funciona.",
-      "path": "/blog/sistema-de-contenido-para-redes-sociales",
-      "pathEn": "/en/blog/social-media-content-system",
-      "titleEn": "Social Media Content System: Schedule, Cadence & Roles",
-      "descriptionEn": "A social media content system is four operable layers: pillars, cadence per channel, team roles and a measurement loop. Here's how to build one that scales."
+      "title": "Sistema de contenido con IA para marcas y redes",
+      "description": "Guía completa para montar un sistema de operación y producción de contenido con IA para redes sociales y paid media sin perder identidad.",
+      "path": "/blog/sistema-de-contenido-con-ia",
+      "pathEn": "/en/blog/ai-content-system",
+      "titleEn": "AI Content System for Brands & Social Media",
+      "descriptionEn": "Complete guide to building an AI content operation and production system for social media and paid ads without losing brand identity."
     },
     {
       "slug": "como-entrar-pack-3-google-maps",
@@ -295,8 +298,8 @@
       "date": "2026-09-26",
       "title": "Cómo entrar al pack de 3 de Google Maps: guía práctica",
       "description": "Salir en Maps no es ganar la zona. Aprende qué es el pack de 3, los 3 factores que deciden el top 3 y un checklist de 20 minutos para entrar.",
-      "path": "/blog/como-entrar-pack-3-google-maps",
-      "pathEn": "/en/blog/google-maps-3-pack-how-to-rank",
+      "path": "/pulse/blog/como-entrar-pack-3-google-maps",
+      "pathEn": "/en/pulse/blog/google-maps-3-pack-how-to-rank",
       "titleEn": "How to Get Into the Google Maps 3-Pack: What It Is and How to Rank",
       "descriptionEn": "The Google Maps 3-pack shows only 3 businesses per local search. Learn what it is, the 3 ranking factors and a 20-minute checklist to get in."
     },
@@ -311,18 +314,6 @@
       "pathEn": "/en/blog/creative-testing-system-meta-tiktok",
       "titleEn": "Creative Testing System for Meta & TikTok Ads: The Framework to Scale ROAS",
       "descriptionEn": "A 3-layer creative testing system for Meta & TikTok: angle thesis, production matrix and numeric kill/iterate/scale rules tied to your unit economics."
-    },
-    {
-      "slug": "como-responder-resenas-positivas-google",
-      "destino": "pulse",
-      "keyword": "cómo responder reseñas positivas en Google",
-      "date": "2026-10-03",
-      "title": "Cómo responder reseñas positivas en Google: la señal que casi nadie aprovecha",
-      "description": "Responder reseñas positivas en Google no es cortesía: es señal de actividad que Maps premia. Framework anti-plantilla de 4 partes y cómo escalarlo multi-sucursal.",
-      "path": "/blog/como-responder-resenas-positivas-google",
-      "pathEn": "/en/blog/how-to-respond-positive-google-reviews",
-      "titleEn": "How to Respond to Positive Google Reviews (The Signal Almost No One Uses)",
-      "descriptionEn": "Responding to positive Google reviews is an activity signal Maps rewards. Use a 4-part anti-template framework and scale it across every location."
     },
     {
       "slug": "incrementalidad-paid-media",
@@ -343,8 +334,8 @@
       "date": "2026-10-10",
       "title": "Cómo eliminar reseñas falsas en Google: guía operativa 2025",
       "description": "Cómo eliminar reseñas falsas en Google, detectar ataques de la competencia, denunciarlas citando políticas y qué hacer si Google no las borra.",
-      "path": "/blog/como-eliminar-resenas-falsas-google",
-      "pathEn": "/en/blog/remove-fake-google-reviews",
+      "path": "/pulse/blog/como-eliminar-resenas-falsas-google",
+      "pathEn": "/en/pulse/blog/remove-fake-google-reviews",
       "titleEn": "Fake Google Reviews: Remove, Report & Defend Against Competitor Attacks",
       "descriptionEn": "How to spot, report and remove fake Google reviews, appeal when Google won't delete them, and defend your local business from coordinated competitor attacks."
     },
@@ -359,18 +350,6 @@
       "pathEn": "/en/blog/growth-loops",
       "titleEn": "Growth Loops: What They Are and Why They Beat the Funnel",
       "descriptionEn": "Growth loops are self-reinforcing systems where each output feeds the next cycle. Learn the types, how to design one, and when not to force a loop."
-    },
-    {
-      "slug": "rutina-semanal-reputacion-google",
-      "destino": "pulse",
-      "keyword": "rutina semanal de reputación en Google",
-      "date": "2026-10-17",
-      "title": "Rutina semanal de reputación en Google: qué revisar cada lunes",
-      "description": "Convierte la reputación en Google en un sistema: bloque de 20 min cada lunes, auditoría mensual y matriz de roles dueño/gerente/ops para uno o varios locales.",
-      "path": "/blog/rutina-semanal-reputacion-google",
-      "pathEn": "/en/blog/weekly-google-reputation-routine",
-      "titleEn": "The Weekly Google Reputation Routine: Your 20-Minute Monday Checklist",
-      "descriptionEn": "A 20-minute Monday routine plus a monthly audit to keep your Google Business Profile active, answer reviews fast, and run one standard across all locations."
     },
     {
       "slug": "propuesta-de-valor-framework",
@@ -391,8 +370,8 @@
       "date": "2026-10-24",
       "title": "¿Cuántas fotos subir a Google Business Profile? Guía para Maps",
       "description": "Cuántas fotos subir a Google Business Profile, cada cuánto y cuáles mueven el ranking en Maps. Cheat-sheet con cifras concretas y ángulo competitivo.",
-      "path": "/blog/cuantas-fotos-google-business-profile",
-      "pathEn": "/en/blog/how-many-photos-google-business-profile-maps",
+      "path": "/pulse/blog/cuantas-fotos-google-business-profile",
+      "pathEn": "/en/pulse/blog/how-many-photos-google-business-profile-maps",
       "titleEn": "How Many Photos to Upload to Google Business Profile for Maps",
       "descriptionEn": "Photos are an activity signal on Google Maps, not a beauty contest. How many to upload, how often, ideal size, and how to beat the competitor in your pack."
     },
@@ -415,46 +394,10 @@
       "date": "2026-11-07",
       "title": "¿Cuántas reseñas necesitas al mes en Google Maps? | Pulse",
       "description": "No hay número mágico: tu meta mensual = reseñas del competidor nº1 de tu zona +20%. Fórmula, tabla por rubro y regla de recencia.",
-      "path": "/blog/cuantas-resenas-al-mes-google-maps",
-      "pathEn": "/en/blog/google-maps-reviews-per-month-ranking",
+      "path": "/pulse/blog/cuantas-resenas-al-mes-google-maps",
+      "pathEn": "/en/pulse/blog/google-maps-reviews-per-month-ranking",
       "titleEn": "How Many Google Maps Reviews Per Month Do You Need to Rank?",
       "descriptionEn": "There's no magic number. Your monthly review target = the #1 competitor in your category and area +20%. Here's the formula and a reference table."
-    },
-    {
-      "slug": "sistema-produccion-contenido-con-ia",
-      "destino": "picante",
-      "keyword": "sistema de producción de contenido con IA",
-      "date": "2026-11-14",
-      "title": "Sistema de producción de contenido con IA: el motor que sí se ejecuta",
-      "description": "Un sistema de producción de contenido con IA es el flujo que convierte ideas en piezas publicadas sin depender de la motivación. Así se monta paso a paso.",
-      "path": "/blog/sistema-produccion-contenido-con-ia",
-      "pathEn": "/en/blog/ai-content-production-system",
-      "titleEn": "The AI Content Engine: Build a Content System That Ships",
-      "descriptionEn": "Your calendar was never the problem—the production system behind it was. Build an AI content engine with a clear human/AI split and shipping cadence."
-    },
-    {
-      "slug": "como-responder-resenas-google-ia-sin-sonar-robot",
-      "destino": "pulse",
-      "keyword": "cómo responder reseñas de Google con IA",
-      "date": "2026-11-14",
-      "title": "Cómo responder reseñas de Google con IA sin sonar a robot",
-      "description": "Guía práctica para responder reseñas de Google con IA sin sonar robótico: qué debe leer la IA, qué nunca inventar y cómo mantener tu voz en varias sucursales.",
-      "path": "/blog/como-responder-resenas-google-ia-sin-sonar-robot",
-      "pathEn": "/en/blog/respond-google-reviews-ai-without-sounding-robotic",
-      "titleEn": "How to Respond to Google Reviews with AI Without Sounding Like a Robot",
-      "descriptionEn": "Learn how to respond to Google reviews with AI without sounding robotic. A human-criteria framework to keep your brand voice across every location."
-    },
-    {
-      "slug": "sistema-de-operacion-de-contenido",
-      "destino": "picante",
-      "keyword": "sistema de operación de contenido",
-      "date": "2026-11-21",
-      "title": "Sistema de operación de contenido: la máquina que publica sin depender de inspiración",
-      "description": "Un sistema de operación de contenido convierte ideas en piezas publicadas cada semana con cadencia real, roles claros y re-aprovechamiento para GEO.",
-      "path": "/blog/sistema-de-operacion-de-contenido",
-      "pathEn": "/en/blog/content-operation-system",
-      "titleEn": "The Content Machine: A Content Operation System That Ships Weekly",
-      "descriptionEn": "A content operation system is the full machine—ideas, brief, production, QA, publishing, measurement, repurposing—that ships weekly without burning out your team."
     },
     {
       "slug": "como-subir-calificacion-google-maps",
@@ -463,8 +406,8 @@
       "date": "2026-11-21",
       "title": "Cómo subir la calificación en Google Maps (y recuperarla si bajó)",
       "description": "Cuántas reseñas de 5★ necesitas para subir de 4.2 a 4.5, por qué bajó tu rating y cómo recuperarlo. Fórmula, tablas y pasos accionables por rol.",
-      "path": "/blog/como-subir-calificacion-google-maps",
-      "pathEn": "/en/blog/raise-google-maps-rating",
+      "path": "/pulse/blog/como-subir-calificacion-google-maps",
+      "pathEn": "/en/pulse/blog/raise-google-maps-rating",
       "titleEn": "How to Raise Your Google Maps Rating (and Recover It If It Dropped)",
       "descriptionEn": "The exact math to raise your Google Maps rating, how many 5-star reviews you need, and a weekly recovery plan by role for single and multi-location businesses."
     },
@@ -487,8 +430,8 @@
       "date": "2026-11-28",
       "title": "Preguntas y Respuestas de Google Business Profile: toma el control",
       "description": "El Q&A de Google es la única parte de tu ficha donde un desconocido responde por ti. Protocolo de 5 pasos para auditarlo, sembrarlo y corregirlo.",
-      "path": "/blog/preguntas-respuestas-google-business-profile",
-      "pathEn": "/en/blog/google-business-profile-qa-control",
+      "path": "/pulse/blog/preguntas-respuestas-google-business-profile",
+      "pathEn": "/en/pulse/blog/google-business-profile-qa-control",
       "titleEn": "Google Business Profile Q&A: Take Control Before a Stranger Answers",
       "descriptionEn": "The Q&A on your Google Business Profile lets strangers answer for your business. Here's a 5-step protocol to audit, seed FAQs, monitor and fix it."
     },
@@ -511,8 +454,8 @@
       "date": "2026-12-05",
       "title": "Cómo leer el rendimiento de tu Perfil de Empresa de Google",
       "description": "Aprende a leer el rendimiento de tu Perfil de Empresa de Google y a detectar los 3 números que avisan que pierdes clientes de tu zona en Maps.",
-      "path": "/blog/como-leer-rendimiento-perfil-google",
-      "pathEn": "/en/blog/read-google-business-profile-performance",
+      "path": "/pulse/blog/como-leer-rendimiento-perfil-google",
+      "pathEn": "/en/pulse/blog/read-google-business-profile-performance",
       "titleEn": "How to Read Your Google Business Profile Performance (and Spot Zone Loss)",
       "descriptionEn": "Learn how to read your Google Business Profile performance and spot the 3 numbers that warn Google is sending your customers to a competitor nearby."
     },
