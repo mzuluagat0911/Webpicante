@@ -2,6 +2,7 @@ import { execSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import type { PublishedPost } from "../lib/state.js";
+import { finalPath, loadPathRedirects } from "../lib/paths.js";
 
 interface SitemapEntry {
   es: string;
@@ -39,15 +40,23 @@ export function renderSitemap(posts: PublishedPost[], siteUrl: string): string {
   const base = siteUrl.replace(/\/$/, "");
   const today = new Date().toISOString().slice(0, 10);
   const rows: string[] = [];
+  const seen = new Set<string>();
+  const redirects = loadPathRedirects();
 
   const pushUrl = (path: string, file: string, esPath?: string, enPath?: string, fallbackDate?: string) => {
-    const loc = `${base}${path === "/" ? "/" : path}`;
-    const lastmod = gitLastMod(file, fallbackDate || today);
+    const final = finalPath(path, redirects);
+    const loc = `${base}${final === "/" ? "/" : final}`;
+    if (seen.has(loc)) return;
+    seen.add(loc);
+    const finalFile = `${final.replace(/^\//, "")}.html`;
+    const lastmod = gitLastMod(existsSync(resolve(process.cwd(), finalFile)) ? finalFile : file, fallbackDate || today);
+    const esFinal = esPath ? finalPath(esPath, redirects) : undefined;
+    const enFinal = enPath ? finalPath(enPath, redirects) : undefined;
     const links =
-      esPath && enPath
-        ? `\n    <xhtml:link rel="alternate" hreflang="es" href="${base}${esPath}" />` +
-          `\n    <xhtml:link rel="alternate" hreflang="en" href="${base}${enPath}" />` +
-          `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${base}${esPath}" />`
+      esFinal && enFinal
+        ? `\n    <xhtml:link rel="alternate" hreflang="es" href="${base}${esFinal}" />` +
+          `\n    <xhtml:link rel="alternate" hreflang="en" href="${base}${enFinal}" />` +
+          `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${base}${esFinal}" />`
         : "";
     rows.push(`  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod}</lastmod>${links}\n  </url>`);
   };
@@ -60,11 +69,13 @@ export function renderSitemap(posts: PublishedPost[], siteUrl: string): string {
   }
 
   for (const post of posts) {
-    const fileEs = `${post.path.replace(/^\//, "")}.html`;
-    const fileEn = post.pathEn ? `${post.pathEn.replace(/^\//, "")}.html` : undefined;
-    pushUrl(post.path, fileEs, post.pathEn ? post.path : undefined, post.pathEn, post.date);
-    if (post.pathEn && fileEn) {
-      pushUrl(post.pathEn, fileEn, post.path, post.pathEn, post.date);
+    const esFinal = finalPath(post.path, redirects);
+    const enFinal = post.pathEn ? finalPath(post.pathEn, redirects) : undefined;
+    const fileEs = `${esFinal.replace(/^\//, "")}.html`;
+    const fileEn = enFinal ? `${enFinal.replace(/^\//, "")}.html` : undefined;
+    pushUrl(esFinal, fileEs, enFinal ? esFinal : undefined, enFinal, post.date);
+    if (enFinal && fileEn) {
+      pushUrl(enFinal, fileEn, esFinal, enFinal, post.date);
     }
   }
 
