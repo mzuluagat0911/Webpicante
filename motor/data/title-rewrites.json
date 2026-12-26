@@ -76,5 +76,31 @@
       "ai conversion tracking",
       "do any platforms attribute conversions to specific ai assistants?"
     ]
+  },
+  {
+    "date": "2026-12-26T17:52:20.877Z",
+    "url": "https://www.wearepicante.com/blog/que-es-geo",
+    "file": "blog/que-es-geo.html",
+    "old_title": "Qué es GEO: guía de una Agencia GEO para aparecer en ChatGPT",
+    "new_title": "Qué es GEO: cómo aparecer en ChatGPT y la IA de Google",
+    "old_description": "GEO (Generative Engine Optimization) es optimizar tu contenido para que ChatGPT, Perplexity y las respuestas de IA de Google te citen. Guía práctica para marcas.",
+    "new_description": "GEO es optimizar tu contenido para que ChatGPT, Perplexity y la IA de Google te citen. Qué es, en qué difiere del SEO y 5 pasos para lograrlo.",
+    "reason": "Pongo la búsqueda principal al inicio y aclaro la promesa (qué es, diferencia con SEO y pasos) para mejorar el CTR desde su posición media.",
+    "metrics": {
+      "clicks": 0,
+      "impressions": 72,
+      "ctr": 0,
+      "position": 14.666666666666666
+    },
+    "top_queries": [
+      "agencia geo",
+      "geo chatgpt",
+      "geo",
+      "que es el geo en ia",
+      "agencia de geo en méxico para que mi marca aparezca en chatgpt",
+      "cómo hacer geo en perplexity",
+      "geo ia",
+      "posicionamiento geo"
+    ]
   }
 ]

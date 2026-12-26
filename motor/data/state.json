@@ -24,7 +24,8 @@
       "MER marketing efficiency ratio",
       "cómo diseñar una oferta",
       "cómo distribuir el presupuesto de marketing entre canales",
-      "workflows de IA marca-segura para marketing"
+      "workflows de IA marca-segura para marketing",
+      "AI agents for marketing operations"
     ],
     "pulse": [
       "por qué mi competencia aparece antes en Google Maps",
@@ -47,7 +48,8 @@
       "preguntas y respuestas de Google Business Profile",
       "cómo leer el rendimiento de tu Perfil de Empresa de Google",
       "perfil de empresa de Google suspendido",
-      "las palabras clave en las reseñas ayudan a posicionar en Google Maps"
+      "las palabras clave en las reseñas ayudan a posicionar en Google Maps",
+      "las publicaciones de Google Business Profile ayudan a posicionar"
     ]
   },
   "published": [
@@ -56,8 +58,8 @@
       "destino": "picante",
       "keyword": "qué es GEO",
       "date": "2026-07-25",
-      "title": "Qué es GEO: guía de una Agencia GEO para aparecer en ChatGPT",
-      "description": "GEO (Generative Engine Optimization) es optimizar tu contenido para que ChatGPT, Perplexity y las respuestas de IA de Google te citen. Guía práctica para marcas.",
+      "title": "Qué es GEO: cómo aparecer en ChatGPT y la IA de Google",
+      "description": "GEO es optimizar tu contenido para que ChatGPT, Perplexity y la IA de Google te citen. Qué es, en qué difiere del SEO y 5 pasos para lograrlo.",
       "path": "/blog/que-es-geo",
       "pathEn": "/en/blog/what-is-geo",
       "titleEn": "What is GEO and How to Appear in ChatGPT & Google AI | Picante Studio",
@@ -506,6 +508,30 @@
       "pathEn": "/en/blog/keywords-in-reviews-google-maps-ranking",
       "titleEn": "Do Keywords in Reviews Help You Rank on Google Maps?",
       "descriptionEn": "Quick answer: no, keywords in reviews won't move your Google Maps rank much. See what actually does: volume, rating, recency, velocity and owner replies."
+    },
+    {
+      "slug": "agentes-ia-operaciones-marketing",
+      "destino": "picante",
+      "keyword": "AI agents for marketing operations",
+      "date": "2026-12-26",
+      "title": "Agentes de IA para operaciones de marketing: el sistema, no el hype",
+      "description": "Qué tareas de marketing ops delegar a agentes de IA y cuáles no. Framework brief → brand guidelines → output, humano en el loop y métricas reales.",
+      "path": "/blog/agentes-ia-operaciones-marketing",
+      "pathEn": "/en/blog/ai-agents-for-marketing-operations",
+      "titleEn": "AI Agents for Marketing Operations: The System, Not the Hype",
+      "descriptionEn": "AI agents for marketing operations work when you delegate repetitive tasks with codifiable rules and a clear source of truth. Here's the decision map."
+    },
+    {
+      "slug": "publicaciones-google-business-profile-posicionar-maps",
+      "destino": "pulse",
+      "keyword": "las publicaciones de Google Business Profile ayudan a posicionar",
+      "date": "2026-12-26",
+      "title": "¿Las publicaciones de Google Business Profile ayudan a posicionar en Maps?",
+      "description": "¿Los posts de Google Business Profile suben tu ranking en Maps? No directamente. Mira qué señales GBP sí pesan y dónde reasignar el tiempo del equipo.",
+      "path": "/pulse/blog/publicaciones-google-business-profile-posicionar-maps",
+      "pathEn": "/en/pulse/blog/gbp-posts-rank-google-maps",
+      "titleEn": "Do Google Business Profile Posts Help You Rank on Maps?",
+      "descriptionEn": "GBP posts barely move your Maps ranking. See what the Sterling Sky test and Whitespark data show, and where to reassign your team's time instead."
     }
   ]
 }
